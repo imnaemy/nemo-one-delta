@@ -1,0 +1,1289 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEMO — Erlangga Institute | Platform LMS &amp; Pustaka Digital Kampus Indonesia</title>
+  <meta name="description" content="NEMO (Navigation for E-learning and Mastery Online) oleh Erlangga Institute — Penerbit Erlangga Group. Ekosistem LMS kampus, pustaka digital, peta jaringan mitra, dan analitik pembelajaran terpadu di 34 provinsi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+
+  <!-- Floating Scroll-Aware Sticky Navbar -->
+  <header class="floating-nav" id="floating-nav" aria-label="Navigasi utama mengambang">
+    <div class="nav-container">
+      <a href="#beranda" class="brand-logo-link" aria-label="NEMO — Navigation for E-learning and Mastery Online">
+        <img src="./assets/logo-nemo.png" alt="NEMO — Navigation for E-learning and Mastery Online" class="brand-logo-img" />
+      </a>
+
+      <nav class="nav-links" aria-label="Menu bagian halaman">
+        <a href="#infografis">Infografis</a>
+        <a href="#peta-mitra">Peta Mitra</a>
+        <a href="#promo">Promo &amp; Iklan</a>
+        <a href="#peran">5 Peran</a>
+        <a href="#fitur">Fitur</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-label="Ubah mode gelap atau terang" title="Ubah tema">
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+        </button>
+        <button type="button" class="btn-text-nav" data-open-modal="login">Login</button>
+        <button type="button" class="btn-sky-sm" data-open-modal="demo">Akses Platform</button>
+        <button type="button" class="hamburger-btn" data-menu-toggle aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile / Tablet Navigation Drawer (<1024px) -->
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <div class="mobile-drawer-backdrop" data-menu-close></div>
+    <aside class="mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="Menu navigasi seluler">
+      <div class="mobile-drawer-head">
+        <a href="#beranda" class="brand-logo-link" data-menu-close>
+          <img src="./assets/logo-nemo.png" alt="NEMO" class="brand-logo-img brand-logo-img--sm" />
+        </a>
+        <button type="button" class="icon-btn" data-menu-close aria-label="Tutup menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <nav class="mobile-drawer-links" aria-label="Tautan navigasi">
+        <a href="#beranda" data-menu-close>Beranda</a>
+        <a href="#infografis" data-menu-close>Infografis Data</a>
+        <a href="#peta-mitra" data-menu-close>Peta Jaringan Mitra</a>
+        <a href="#promo" data-menu-close>Kotak Iklan &amp; Promo</a>
+        <a href="#peran" data-menu-close>5 Peran Ekosistem</a>
+        <a href="#fitur" data-menu-close>Fitur Unggulan</a>
+        <a href="#berita" data-menu-close>Berita &amp; Agenda</a>
+        <a href="#faq" data-menu-close>FAQ Institusi</a>
+      </nav>
+      <div class="mobile-drawer-actions">
+        <button type="button" class="btn-outline-full" data-open-modal="login" data-menu-close>Masuk ke Platform</button>
+        <button type="button" class="btn-sky-full" data-open-modal="demo" data-menu-close>Jadwalkan Demo Kampus</button>
+      </div>
+    </aside>
+  </div>
+
+  <main id="main-content">
+    <!-- ================================================================
+         ETHEREAL LUMINOUS MIST HERO (Adiyo Pill Nav + Sculpted Metaballs)
+         ================================================================ -->
+    <section class="hero-sky" id="beranda">
+      <img
+        src="./assets/hero-sky.jpg"
+        alt=""
+        class="hero-sky-bg"
+        fetchpriority="high"
+        decoding="async"
+      />
+      <div class="hero-aurora hero-aurora--1" data-parallax="-0.16" aria-hidden="true"></div>
+      <div class="hero-aurora hero-aurora--2" data-parallax="0.18" aria-hidden="true"></div>
+      <div class="hero-sky-scrim" aria-hidden="true"></div>
+
+      <div class="hero-inner container">
+        <!-- Floating Pure-White Pill Top Navbar (Exact Adiyo Reference Craft!) -->
+        <header class="hero-pill-bar hero-anim hero-anim--1">
+          <a href="#beranda" class="brand-logo-link" aria-label="NEMO — Navigation for E-learning and Mastery Online">
+            <img src="./assets/logo-nemo.png" alt="NEMO — Navigation for E-learning and Mastery Online" class="brand-logo-hero" />
+          </a>
+
+          <nav class="hero-nav" aria-label="Navigasi utama">
+            <a href="#infografis">Infografis</a>
+            <a href="#peta-mitra">Peta Mitra</a>
+            <a href="#promo">Promo &amp; Iklan</a>
+            <a href="#peran">5 Peran</a>
+            <a href="#fitur">Fitur</a>
+            <a href="#faq">FAQ</a>
+          </nav>
+
+          <div class="hero-topbar-actions">
+            <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-label="Ubah mode gelap atau terang" title="Ubah tema">
+              <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
+              <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+              </svg>
+            </button>
+            <button type="button" class="btn-text-nav" data-open-modal="login">Login</button>
+            <button type="button" class="btn-sky-sm" data-open-modal="demo">Akses Platform</button>
+            <button type="button" class="hamburger-btn" data-menu-toggle aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-drawer">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                <line x1="4" y1="7" x2="20" y2="7" />
+                <line x1="4" y1="12" x2="20" y2="12" />
+                <line x1="4" y1="17" x2="20" y2="17" />
+              </svg>
+            </button>
+          </div>
+        </header>
+
+        <!-- Clean Editorial Hero Copy + Primary CTA -->
+        <div class="hero-copy" data-parallax="-0.08">
+          <div class="hero-eyebrow-pill hero-anim hero-anim--1">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Ekosistem LMS &amp; Pustaka Digital · Erlangga Institute</span>
+          </div>
+          <h1 class="hero-h1 hero-anim hero-anim--2">
+            Sederhanakan Akademik,<br />Maksimalkan <span class="hero-text-grad">Pembelajaran</span>
+          </h1>
+          <p class="hero-desc hero-anim hero-anim--3">
+            Satu platform pembelajaran perguruan tinggi yang menghubungkan <strong>185+ kampus mitra</strong>, <strong>480+ guru besar</strong>, <strong>1.850+ jurnal</strong>, dan <strong>145.800+ lisensi aktif</strong> di seluruh Indonesia.
+          </p>
+          <div class="hero-cta-wrap hero-anim hero-anim--4">
+            <button type="button" class="btn-sky-lg btn-shine" data-open-modal="demo">
+              <span>Akses Platform NEMO</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+            <a href="#peta-mitra" class="btn-frosted-light">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              <span>Jelajahi Peta Mitra</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Sculpted Organic Connected-Pod Ecosystem Showcase -->
+        <div class="hero-eco-stage hero-anim hero-anim--5" aria-label="Ringkasan ekosistem terintegrasi NEMO">
+          <!-- LEFT DIAGONAL CONNECTED METABALL POD -->
+          <div class="eco-metaball eco-metaball--left" data-tilt data-parallax="-0.05">
+            <svg class="metaball-svg" viewBox="0 0 340 320" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="metaLeftGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="var(--meta-left-1)" />
+                  <stop offset="100%" stop-color="var(--meta-left-2)" />
+                </linearGradient>
+              </defs>
+              <path d="M0,36 Q0,0 36,0 L132,0 Q168,0 168,36 L168,108 C168,144 176,152 212,152 L304,152 Q340,152 340,188 L340,284 Q340,320 304,320 L208,320 Q172,320 172,284 L172,212 C172,176 164,168 128,168 L36,168 Q0,168 0,132 Z" fill="url(#metaLeftGrad)" stroke="var(--meta-stroke)" stroke-width="1.4" />
+            </svg>
+
+            <!-- Upper-Left Bubble: Floating Connected NEMO Module Icons -->
+            <div class="meta-slot meta-slot--tl">
+              <div class="orbit-cluster" aria-label="Modul terhubung: Pustaka Erlangga, PDDIKTI, Virtual Lab, Bank Soal, dan Jurnal">
+                <span class="orbit-bubble orbit-b1" title="Pustaka Digital Erlangga">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                </span>
+                <span class="orbit-bubble orbit-b2" title="Sinkronisasi PDDIKTI &amp; SSO">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                </span>
+                <span class="orbit-bubble orbit-b3" title="VLSM Virtual Lab">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+                </span>
+                <span class="orbit-bubble orbit-b4" title="Evaluasi &amp; Bank Soal">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="21" y1="4" x2="14" y2="4"/><line x1="10" y1="4" x2="3" y2="4"/><line x1="21" y1="12" x2="12" y2="12"/><line x1="8" y1="12" x2="3" y2="12"/><line x1="14" y1="2" x2="14" y2="6"/><line x1="8" y1="10" x2="8" y2="14"/></svg>
+                </span>
+                <span class="orbit-bubble orbit-b5" title="1.850+ Jurnal Ilmiah">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                </span>
+                <span class="orbit-bubble orbit-b6" title="34 Provinsi Terhubung">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                </span>
+              </div>
+            </div>
+
+            <!-- Lower-Inner-Left Bubble: Crisp White Inset Metric Card -->
+            <div class="meta-slot meta-slot--br">
+              <div class="meta-inset-card">
+                <div class="meta-stat-head">
+                  <span class="meta-icon-circle" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                  </span>
+                  <strong>96,4%</strong>
+                </div>
+                <p>Tingkat adopsi di <strong>185+</strong> kampus mitra</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- CENTER GLOWING NEMO HUB CAPSULE (Background-Free, Larger Transparent Logo!) -->
+          <div class="eco-center-hub" data-tilt data-parallax="0.03">
+            <div class="hub-glow-core" aria-hidden="true"></div>
+            <div class="hub-ring hub-ring--1" aria-hidden="true"></div>
+            <div class="hub-ring hub-ring--2" aria-hidden="true"></div>
+            <div class="hub-ring hub-ring--3" aria-hidden="true"></div>
+            <span class="hub-sparkle hs-1" aria-hidden="true"></span>
+            <span class="hub-sparkle hs-2" aria-hidden="true"></span>
+            <span class="hub-sparkle hs-3" aria-hidden="true"></span>
+            <span class="hub-sparkle hs-4" aria-hidden="true"></span>
+            <span class="hub-sparkle hs-5" aria-hidden="true"></span>
+            <span class="hub-sparkle hs-6" aria-hidden="true"></span>
+
+            <!-- Official NEMO Logo Floating Directly Without Box Background -->
+            <div class="hub-logo-free">
+              <img src="./assets/logo-nemo.png" alt="NEMO — Navigation for E-learning and Mastery Online" class="hub-logo-img" />
+            </div>
+            <div class="hub-caption-pill">
+              <span class="hub-live-dot" aria-hidden="true"></span>
+              <span>34 Provinsi · 5 Peran · 1 Ekosistem</span>
+            </div>
+          </div>
+
+          <!-- RIGHT DIAGONAL CONNECTED METABALL POD (Exact Mirror!) -->
+          <div class="eco-metaball eco-metaball--right" data-tilt data-parallax="-0.06">
+            <svg class="metaball-svg" viewBox="0 0 340 320" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="metaRightGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="var(--meta-right-1)" />
+                  <stop offset="100%" stop-color="var(--meta-right-2)" />
+                </linearGradient>
+              </defs>
+              <path transform="translate(340, 0) scale(-1, 1)" d="M0,36 Q0,0 36,0 L132,0 Q168,0 168,36 L168,108 C168,144 176,152 212,152 L304,152 Q340,152 340,188 L340,284 Q340,320 304,320 L208,320 Q172,320 172,284 L172,212 C172,176 164,168 128,168 L36,168 Q0,168 0,132 Z" fill="url(#metaRightGrad)" stroke="var(--meta-stroke)" stroke-width="1.4" />
+            </svg>
+
+            <!-- Upper-Right Bubble: Giant Soft Ice-Blue Metric Card -->
+            <div class="meta-slot meta-slot--tr">
+              <div class="meta-inset-card meta-inset-card--sky">
+                <strong class="meta-big-kpi">145.8K+</strong>
+                <p>Lisensi aktif &amp; <strong>3.240+</strong> pustaka digital</p>
+              </div>
+            </div>
+
+            <!-- Lower-Inner-Right Bubble: Dewan Guru Besar & Penulis Avatars -->
+            <div class="meta-slot meta-slot--bl">
+              <div class="meta-people-box">
+                <span class="meta-people-title">Guru Besar &amp;<br />Penulis Mitra</span>
+                <strong class="meta-people-count">2.930+ Pakar</strong>
+                <div class="meta-avatar-row" aria-label="480+ Profesor dan 2.450+ Penulis">
+                  <span class="meta-av" style="--c:#052859">HW</span>
+                  <span class="meta-av" style="--c:#0284c7">SR</span>
+                  <span class="meta-av" style="--c:#d97706">AP</span>
+                  <span class="meta-av" style="--c:#1d4ed8">DM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SEAMLESS ANIMATED PARTNER ECOSYSTEM MARQUEE
+         ================================================================ -->
+    <section class="partner-bar" aria-label="Mitra dan ekosistem akademik NEMO">
+      <div class="container">
+        <p class="partner-bar-title">Dipercaya Mitra &amp; Standar Ekosistem Pendidikan Tinggi Indonesia</p>
+      </div>
+      <div class="partner-marquee-shell">
+        <div class="partner-marquee-track">
+          <div class="partner-marquee-group">
+            <span class="pl-chip"><strong>Penerbit Erlangga</strong></span>
+            <span class="pl-chip"><strong>Erlangga Institute</strong></span>
+            <span class="pl-chip">Sinkronisasi PDDIKTI</span>
+            <span class="pl-chip">Jaringan 480+ Guru Besar</span>
+            <span class="pl-chip">Standar OBE &amp; LAM</span>
+            <span class="pl-chip">185+ Kampus Nusantara</span>
+            <span class="pl-chip">3.240+ Pustaka Digital</span>
+            <span class="pl-chip">14 Negara Kolaborasi</span>
+          </div>
+          <div class="partner-marquee-group" aria-hidden="true">
+            <span class="pl-chip"><strong>Penerbit Erlangga</strong></span>
+            <span class="pl-chip"><strong>Erlangga Institute</strong></span>
+            <span class="pl-chip">Sinkronisasi PDDIKTI</span>
+            <span class="pl-chip">Jaringan 480+ Guru Besar</span>
+            <span class="pl-chip">Standar OBE &amp; LAM</span>
+            <span class="pl-chip">185+ Kampus Nusantara</span>
+            <span class="pl-chip">3.240+ Pustaka Digital</span>
+            <span class="pl-chip">14 Negara Kolaborasi</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         PRIORITY 1: INFOGRAFIS TERKUANTIFIKASI (Sculpted Mirrored Folders)
+         ================================================================ -->
+    <section class="section section--infografis" id="infografis">
+      <div class="section-orb section-orb--left" data-parallax="0.16" aria-hidden="true"></div>
+      <div class="section-orb section-orb--right" data-parallax="-0.14" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head-center" data-reveal>
+          <span class="ice-pill">Infografis Ekosistem</span>
+          <h2 class="section-title">Ekosistem Erlangga dalam Angka</h2>
+          <p class="section-lead">
+            Seluruh kekuatan jaringan akademik, publikasi ilmiah, dan lisensi kampus NEMO disajikan secara terukur dan transparan.
+          </p>
+        </div>
+
+        <!-- 3 Sculpted Asymmetric Sky-Blue Folder Cards -->
+        <div class="folder-grid" data-reveal-group>
+          <!-- Folder 1 (Left) -->
+          <article class="folder-card folder-card--left" data-reveal-item data-tilt>
+            <svg class="folder-shape-svg" viewBox="0 0 380 432" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="folderGradL" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="var(--folder-top)" />
+                  <stop offset="100%" stop-color="var(--folder-bot)" />
+                </linearGradient>
+              </defs>
+              <path d="M0,26 Q0,0 26,0 L134,0 C156,0 164,34 190,34 L354,34 Q380,34 380,60 L380,406 Q380,432 354,432 L26,432 Q0,432 0,406 Z" fill="url(#folderGradL)" />
+            </svg>
+
+            <div class="folder-content folder-content--tabbed">
+              <div class="folder-glass-panel">
+                <div class="fg-heading">Kontributor &amp; Mitra</div>
+                <div class="fg-stack-rows">
+                  <div class="fg-white-row">
+                    <span class="fg-row-icon" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    </span>
+                    <span class="fg-row-label">Profesor &amp; Guru Besar</span>
+                    <strong class="fg-row-val" data-count-target="480" data-count-suffix="+">480+</strong>
+                  </div>
+                  <div class="fg-white-row">
+                    <span class="fg-row-icon" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+                    </span>
+                    <span class="fg-row-label">Jaringan Penulis</span>
+                    <strong class="fg-row-val" data-count-target="2450" data-count-suffix="+">2.450+</strong>
+                  </div>
+                  <div class="fg-white-row">
+                    <span class="fg-row-icon" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/></svg>
+                    </span>
+                    <span class="fg-row-label">Kampus (34 Provinsi)</span>
+                    <strong class="fg-row-val" data-count-target="185" data-count-suffix="+">185+</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="folder-caption">
+                <h3>Jaringan Profesor &amp; Penulis</h3>
+                <p>Materi perkuliahan dan buku ajar dikurasi langsung oleh 480+ guru besar serta 2.450+ penulis di 185+ kampus mitra.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Folder 2 (Center) -->
+          <article class="folder-card folder-card--center" data-reveal-item data-tilt data-parallax="0.045">
+            <div class="folder-content folder-content--center">
+              <div class="folder-center-rail">
+                <div class="fc-mini-tile">
+                  <span class="fc-tile-badge fc-tile-badge--blue" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h6"/></svg>
+                  </span>
+                  <div class="fc-tile-text">
+                    <small>LISENSI AKTIF (LICENSE)</small>
+                    <strong data-count-target="145800" data-count-suffix="+">145.800+</strong>
+                  </div>
+                </div>
+
+                <div class="fc-mini-tile">
+                  <span class="fc-tile-badge fc-tile-badge--sky" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                  </span>
+                  <div class="fc-tile-text">
+                    <small>KELAS AKTIF · ADOPSI 96,4%</small>
+                    <strong data-count-target="12400" data-count-suffix="+">12.400+</strong>
+                  </div>
+                </div>
+
+                <div class="fc-mini-tile fc-mini-tile--peek" aria-hidden="true">
+                  <span class="fc-tile-badge fc-tile-badge--gold">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                  </span>
+                  <div class="fc-tile-text">
+                    <small>KOLABORASI GLOBAL</small>
+                    <strong>14 Negara Mitra</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="folder-caption folder-caption--elevated">
+                <h3>Lisensi &amp; Skala Nasional</h3>
+                <p>145.800+ kursi lisensi aktif mahasiswa dan dosen (+28% YoY) terkelola terpusat di 12.400+ kelas aktif.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Folder 3 (Right) -->
+          <article class="folder-card folder-card--right" data-reveal-item data-tilt>
+            <svg class="folder-shape-svg" viewBox="0 0 380 432" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="folderGradR" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="var(--folder-top)" />
+                  <stop offset="100%" stop-color="var(--folder-bot)" />
+                </linearGradient>
+              </defs>
+              <path d="M380,26 Q380,0 354,0 L246,0 C224,0 216,34 190,34 L26,34 Q0,34 0,60 L0,406 Q0,432 26,432 L354,432 Q380,432 380,406 Z" fill="url(#folderGradR)" />
+            </svg>
+
+            <div class="folder-content folder-content--tabbed">
+              <div class="folder-glass-panel folder-glass-panel--spotlight">
+                <div class="fg-spot-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                </div>
+                <div class="fg-spot-num" data-count-target="1850" data-count-suffix="+">1.850+</div>
+                <div class="fg-spot-title">Jurnal Ilmiah Terkurasi</div>
+                <div class="fg-spot-sub">3.240+ Buku &amp; E-Modul · 42.500+ Bank Soal · 28 Lab</div>
+              </div>
+
+              <div class="folder-caption">
+                <h3>Jurnal, Pustaka &amp; Virtual Lab</h3>
+                <p>Akses langsung 1.850+ jurnal, 3.240+ buku resmi Erlangga, 42.500+ bank soal, dan 28 modul praktikum interaktif.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Secondary Quantified KPI Row -->
+        <div class="kpi-strip" aria-label="Indikator capaian kuantitatif tambahan" data-reveal-group>
+          <div class="kpi-pill-card" data-reveal-item>
+            <strong data-count-target="3240" data-count-suffix="+">3.240+</strong>
+            <span>Judul Buku &amp; E-Modul</span>
+          </div>
+          <div class="kpi-pill-card" data-reveal-item>
+            <strong data-count-target="42500" data-count-suffix="+">42.500+</strong>
+            <span>Bank Soal Tervalidasi</span>
+          </div>
+          <div class="kpi-pill-card" data-reveal-item>
+            <strong data-count-target="28" data-count-suffix=" Lab">28 Lab</strong>
+            <span>Modul Virtual Lab VLSM</span>
+          </div>
+          <div class="kpi-pill-card" data-reveal-item>
+            <strong data-count-target="96.4" data-count-decimals="1" data-count-suffix="%">96,4%</strong>
+            <span>Tingkat Adopsi &amp; Kepuasan</span>
+          </div>
+        </div>
+
+        <p class="data-footnote" data-reveal>
+          <svg class="inline-svg-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          <span>Sumber: <strong>Data Ekosistem NEMO &amp; Penerbit Erlangga (Indikatif Q4 2026)</strong> — siap disinkronkan real-time ke API statistik kampus &amp; PDDIKTI.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         PRIORITY 2: ORGANIC FLUID INDONESIA NETWORK MAP + ANIMATED DATA STREAMS
+         ================================================================ -->
+    <section class="section section--map" id="peta-mitra">
+      <div class="container">
+        <div class="section-head-split" data-reveal>
+          <div>
+            <span class="ice-pill">Peta Jaringan Nasional</span>
+            <h2 class="section-title">Peta Mitra &amp; Kontributor Materi Erlangga</h2>
+            <p class="section-lead">
+              Pilih pulau atau koridor wilayah pada peta Nusantara untuk meninjau sebaran kampus mitra, guru besar, penulis, jurnal, dan lisensi aktif secara interaktif.
+            </p>
+          </div>
+          <div class="map-filter-group" role="group" aria-label="Filter lapisan data peta">
+            <button type="button" class="filter-pill is-active" data-map-layer="all">Semua Data</button>
+            <button type="button" class="filter-pill" data-map-layer="kampus">Kampus (185+)</button>
+            <button type="button" class="filter-pill" data-map-layer="kontributor">Kontributor (2.930+)</button>
+            <button type="button" class="filter-pill" data-map-layer="lisensi">Lisensi (145.8K+)</button>
+          </div>
+        </div>
+
+        <div class="map-layout" data-reveal-group>
+          <!-- Organic Fluid Cartographic Map -->
+          <div class="map-canvas-card" data-reveal-item>
+            <div class="map-canvas-topbar">
+              <div class="map-legend">
+                <span class="legend-item"><i class="dot-hub"></i> Hub Utama Nasional</span>
+                <span class="legend-item"><i class="dot-region"></i> Simpul Wilayah Mitra</span>
+                <span class="legend-item"><i class="dot-intl"></i> 14 Negara Kolaborasi</span>
+              </div>
+              <span class="map-coverage-badge">34 PROVINSI TERJANGKAU</span>
+            </div>
+
+            <div class="map-svg-wrap" id="map-svg-wrap">
+              <div class="map-tooltip" id="map-tooltip" role="tooltip" hidden></div>
+              <svg class="indonesia-map" viewBox="0 0 1000 440" role="img" aria-label="Peta geografis interaktif jaringan kampus mitra dan kontributor materi Erlangga di seluruh Indonesia">
+                <defs>
+                  <radialGradient id="oceanGlow" cx="48%" cy="52%" r="64%">
+                    <stop offset="0%" stop-color="var(--map-ocean-inner)" />
+                    <stop offset="100%" stop-color="var(--map-ocean-outer)" />
+                  </radialGradient>
+                  <linearGradient id="islandGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#60b0f8" />
+                    <stop offset="100%" stop-color="#2474d8" />
+                  </linearGradient>
+                  <linearGradient id="islandActiveGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#052859" />
+                    <stop offset="100%" stop-color="#1557b8" />
+                  </linearGradient>
+                  <filter id="islandSoftShadow" x="-8%" y="-8%" width="116%" height="124%">
+                    <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#145db3" flood-opacity="0.18" />
+                  </filter>
+                  <filter id="nodeShadow" x="-60%" y="-60%" width="220%" height="220%">
+                    <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#052859" flood-opacity="0.32" />
+                  </filter>
+                  <filter id="packetGlow" x="-100%" y="-100%" width="300%" height="300%">
+                    <feGaussianBlur stdDeviation="2.5" result="blur" />
+                    <feMerge>
+                      <feMergeNode in="blur" />
+                      <feMergeNode in="SourceGraphic" />
+                    </feMerge>
+                  </filter>
+                </defs>
+
+                <!-- Cartographic Ocean Canvas + Subtle Graticule & Bathymetry -->
+                <rect width="1000" height="440" fill="url(#oceanGlow)" />
+                <g class="map-graticule" fill="none" stroke="rgba(22, 110, 199, 0.09)" stroke-width="1">
+                  <line x1="160" y1="12" x2="160" y2="428" stroke-dasharray="3 7" />
+                  <line x1="330" y1="12" x2="330" y2="428" stroke-dasharray="3 7" />
+                  <line x1="500" y1="12" x2="500" y2="428" stroke-dasharray="3 7" />
+                  <line x1="670" y1="12" x2="670" y2="428" stroke-dasharray="3 7" />
+                  <line x1="840" y1="12" x2="840" y2="428" stroke-dasharray="3 7" />
+                  <line x1="20" y1="90" x2="980" y2="90" stroke-dasharray="3 7" />
+                  <line x1="20" y1="270" x2="980" y2="270" stroke-dasharray="3 7" />
+                  <line x1="20" y1="360" x2="980" y2="360" stroke-dasharray="3 7" />
+                </g>
+
+                <!-- True Geographic 0° Equator Line -->
+                <line x1="20" y1="171.7" x2="980" y2="171.7" stroke="rgba(20, 104, 196, 0.24)" stroke-dasharray="5 6" />
+                <text x="980" y="164.7" text-anchor="end" fill="#3a6ba3" font-size="9.5" font-weight="700" letter-spacing="1.2">0° KHATULISTIWA</text>
+
+                <!-- REAL GEOGRAPHIC INDONESIA ARCHIPELAGO (Projected GeoJSON Coastlines) -->
+                <g class="map-islands" filter="url(#islandSoftShadow)">
+                  <g class="island-region-group" data-region-shape="sumatera" data-region-name="Sumatera">
+                    <path class="island-shape" d="M158.5,122.7 L159.1,125.5 L160.5,127.7 L163.1,129.9 L169.0,133.5 L166.9,128.6 L172.6,127.6 L177.7,133.1 L179.4,138.8 L180.7,139.1 L182.0,140.0 L186.1,139.5 L193.6,145.0 L195.5,152.9 L197.0,153.9 L198.4,155.8 L200.3,157.1 L207.7,157.5 L212.3,162.8 L218.0,161.5 L224.1,166.3 L225.6,171.7 L223.2,172.1 L221.6,172.1 L219.8,175.3 L225.1,178.3 L218.3,181.8 L218.2,184.7 L217.9,185.8 L219.0,186.0 L219.4,186.6 L210.3,186.3 L203.1,193.3 L198.4,191.6 L196.7,189.4 L190.5,188.7 L189.3,189.9 L187.8,190.7 L184.1,189.8 L178.4,184.4 L172.8,181.3 L171.9,179.4 L172.1,178.3 L168.2,177.8 L166.6,172.9 L167.2,168.4 L161.1,167.4 L160.6,166.9 L159.8,165.1 L159.1,164.8 L157.6,165.3 L156.1,160.2 L157.1,158.0 L153.9,154.0 L155.2,149.4 L153.6,144.9 L160.0,143.3 L160.9,140.2 L160.0,137.3 L157.8,136.9 L157.7,136.3 L159.1,128.8 L158.5,122.7 Z M310.9,100.9 L309.6,101.0 L308.5,100.4 L309.1,99.3 L310.5,98.6 L307.9,97.5 L306.6,95.5 L306.6,94.4 L311.0,89.9 L314.5,95.1 L314.2,98.4 L312.5,101.0 L310.9,100.9 Z M205.1,152.4 L211.0,155.8 L211.0,157.9 L199.2,155.8 L198.5,154.6 L199.3,153.5 L200.3,153.4 L199.6,150.8 L200.0,149.9 L202.5,152.4 L205.1,152.4 Z M182.1,132.1 L182.8,131.2 L184.0,130.5 L185.0,131.1 L186.4,133.3 L185.5,137.6 L183.3,139.0 L182.0,138.8 L180.2,138.3 L178.8,134.8 L179.3,132.5 L182.1,132.1 Z M238.0,152.4 L238.2,151.3 L234.4,152.4 L233.7,151.2 L234.2,150.0 L237.3,148.5 L239.2,149.1 L240.6,148.7 L242.2,151.8 L241.0,156.0 L237.9,154.2 L237.4,152.8 L238.0,152.4 Z M200.1,147.9 L199.2,150.8 L200.1,153.3 L199.1,153.3 L198.2,154.0 L196.0,152.1 L195.2,150.4 L194.8,144.5 L196.4,144.4 L198.3,146.3 L200.1,147.9 Z M206.2,152.4 L203.2,151.8 L204.0,150.1 L205.3,149.3 L208.1,149.9 L213.1,155.2 L212.4,155.7 L211.5,155.7 L206.2,152.4 Z M190.8,140.9 L199.6,142.3 L200.5,147.4 L190.8,140.9 Z M240.8,171.7 L244.1,175.4 L245.3,175.5 L245.9,174.7 L247.4,177.1 L246.5,178.1 L245.9,177.9 L244.0,176.6 L243.0,175.7 L238.0,176.4 L240.8,171.7 Z M236.4,180.1 L237.8,179.2 L237.9,178.4 L240.8,180.5 L239.7,182.2 L239.0,184.2 L237.9,183.0 L236.1,184.4 L235.8,182.4 L234.5,181.3 L234.8,179.4 L235.8,180.3 L236.4,180.1 Z M219.8,159.2 L219.5,159.6 L217.8,159.2 L216.9,157.4 L216.7,156.1 L217.3,154.3 L220.4,156.3 L219.8,158.0 L219.8,159.2 Z M228.7,152.3 L227.9,149.7 L231.4,148.6 L232.4,149.7 L232.1,151.7 L228.7,152.3 Z M214.0,158.1 L215.3,158.9 L215.9,160.1 L215.5,161.5 L214.2,161.6 L213.2,162.0 L214.0,158.1 Z M118.4,88.8 L116.8,92.3 L123.7,94.2 L128.7,99.8 L136.8,103.4 L143.4,109.0 L145.8,109.7 L147.1,110.4 L152.1,114.9 L151.8,118.7 L154.0,120.0 L156.4,119.4 L156.8,120.7 L158.5,122.7 L159.1,128.8 L157.7,136.3 L157.8,136.9 L160.0,137.3 L160.9,140.2 L160.0,143.3 L153.6,144.9 L155.2,149.4 L153.9,154.0 L155.7,157.0 L149.0,154.5 L149.1,155.5 L149.1,158.4 L150.5,158.5 L150.6,160.0 L151.5,161.0 L150.4,162.5 L146.7,162.9 L145.8,162.4 L145.2,161.1 L144.2,161.7 L142.5,161.3 L135.9,167.2 L133.9,157.6 L128.5,144.0 L129.5,139.3 L127.1,137.1 L126.6,138.0 L122.5,133.3 L116.4,130.2 L117.1,126.9 L115.1,123.2 L115.2,117.1 L112.6,115.6 L113.1,111.2 L111.0,108.9 L113.2,108.4 L114.1,107.3 L109.7,99.6 L113.9,95.0 L114.6,90.7 L115.2,90.6 L116.3,88.8 L118.4,88.8 Z M103.8,154.0 L103.3,153.6 L101.9,153.5 L95.6,144.3 L103.4,143.3 L107.3,148.9 L111.3,151.4 L112.2,153.1 L111.4,159.5 L110.1,160.7 L107.8,160.9 L103.8,154.0 Z M121.4,183.2 L120.1,181.6 L122.0,176.4 L123.5,178.6 L123.1,182.4 L121.4,183.2 Z M120.7,171.6 L124.4,178.0 L119.6,171.9 L120.7,171.6 Z M125.0,169.8 L123.7,169.6 L123.6,168.9 L125.3,168.1 L129.9,169.4 L125.0,169.8 Z M250.8,210.8 L255.5,207.3 L256.4,206.1 L255.9,204.9 L255.2,204.4 L255.7,203.6 L257.7,201.8 L259.1,201.9 L260.4,201.5 L261.2,203.4 L262.6,203.7 L261.4,204.9 L261.8,205.7 L262.9,206.1 L264.1,205.6 L263.3,201.3 L268.3,202.0 L271.8,208.3 L271.5,213.3 L273.5,218.0 L283.5,221.3 L279.4,228.0 L282.4,230.7 L278.2,231.8 L277.7,230.9 L276.1,229.0 L267.4,225.9 L266.5,224.6 L265.9,222.6 L266.8,219.5 L264.3,217.3 L262.9,212.8 L258.5,211.9 L254.6,213.1 L250.8,210.8 Z M299.5,224.7 L300.2,221.1 L303.2,220.7 L310.3,223.4 L311.8,225.2 L312.4,226.8 L310.0,232.5 L306.1,234.3 L306.0,232.5 L303.9,230.7 L303.6,232.5 L298.8,233.5 L299.2,228.2 L298.0,227.8 L299.5,224.7 Z M285.1,229.7 L281.8,228.9 L282.2,228.3 L283.6,227.5 L285.5,228.4 L285.1,229.7 Z M135.9,167.2 L142.5,161.3 L144.2,161.7 L145.2,161.1 L145.8,162.4 L146.7,162.9 L150.4,162.5 L151.5,161.0 L150.6,160.0 L150.5,158.5 L149.1,158.4 L149.1,155.5 L149.0,154.5 L149.9,154.2 L151.3,154.8 L157.1,158.0 L156.1,160.2 L157.6,165.3 L159.1,164.8 L159.8,165.1 L160.6,166.9 L161.1,167.4 L167.2,168.4 L166.6,172.9 L168.2,177.8 L169.7,178.9 L170.3,177.7 L171.4,177.8 L172.8,181.3 L178.4,184.4 L184.1,189.8 L185.9,190.4 L187.3,190.6 L187.5,193.0 L188.4,193.1 L185.2,195.6 L184.9,200.3 L181.0,204.2 L173.9,204.1 L173.9,206.2 L174.3,208.7 L177.1,212.9 L176.2,217.0 L174.5,217.9 L172.0,219.7 L171.3,218.7 L169.5,216.9 L169.1,215.1 L168.2,214.0 L168.7,208.8 L164.5,203.0 L162.6,197.0 L159.9,196.2 L158.8,188.7 L148.7,177.6 L147.0,172.2 L139.6,167.2 L135.9,167.2 Z M137.9,204.9 L137.5,206.3 L136.1,206.0 L134.8,206.6 L129.3,202.9 L125.0,195.3 L125.9,193.0 L126.2,190.6 L131.0,189.2 L130.9,189.9 L131.5,192.1 L138.2,203.2 L137.9,204.9 Z M160.5,229.7 L161.1,230.3 L161.2,232.5 L159.8,232.5 L159.7,233.5 L161.3,236.1 L160.3,235.7 L158.8,234.4 L158.4,233.8 L158.6,232.2 L155.7,229.4 L156.0,228.4 L155.5,225.8 L156.7,225.4 L160.5,229.7 Z M152.1,224.8 L152.0,220.0 L156.4,224.6 L154.4,226.4 L152.4,225.9 L152.1,224.8 Z M148.7,216.3 L148.9,217.3 L148.1,217.5 L144.4,215.8 L143.0,213.3 L143.7,211.0 L144.8,210.8 L146.1,211.8 L148.7,216.3 Z M263.9,251.3 L261.4,250.7 L260.5,247.9 L255.3,243.8 L249.0,252.3 L244.7,254.1 L241.1,253.5 L238.1,254.8 L235.8,257.2 L235.5,266.1 L226.8,266.7 L222.3,259.7 L219.3,259.9 L217.9,258.6 L218.4,256.9 L219.2,255.7 L214.0,253.8 L212.6,249.5 L206.1,248.1 L203.1,245.4 L203.4,244.6 L204.9,244.2 L206.5,240.0 L207.2,240.0 L208.6,241.1 L209.2,239.9 L209.8,239.8 L210.1,238.7 L209.9,236.8 L205.7,235.1 L202.3,236.1 L200.7,235.0 L200.3,234.4 L200.2,231.7 L199.3,230.8 L195.6,230.2 L192.1,225.2 L196.2,222.2 L198.6,223.6 L202.3,223.4 L206.1,220.7 L207.8,216.2 L212.5,217.3 L214.2,216.4 L213.9,215.3 L213.3,214.6 L214.3,213.7 L215.4,213.3 L218.8,217.0 L219.1,215.2 L218.6,214.5 L218.9,213.8 L220.3,213.6 L221.0,210.3 L218.6,208.7 L219.8,207.6 L220.8,208.2 L221.7,206.7 L228.0,205.5 L229.1,206.6 L235.2,206.0 L237.5,203.1 L239.4,204.1 L240.0,205.0 L238.6,208.7 L239.5,208.9 L240.1,207.5 L242.7,210.2 L245.8,210.5 L246.8,212.1 L247.0,213.2 L245.9,215.0 L245.9,215.9 L251.1,217.7 L253.2,216.8 L260.7,217.9 L261.0,222.8 L264.0,224.1 L264.0,227.2 L264.4,228.0 L268.9,229.5 L269.6,234.5 L268.4,235.2 L266.4,237.1 L265.1,239.8 L264.5,242.2 L267.3,246.1 L265.5,249.3 L265.0,252.1 L263.9,251.3 Z M177.1,215.8 L177.4,215.0 L177.1,212.9 L174.3,208.7 L173.9,206.2 L173.9,204.1 L181.0,204.2 L184.9,200.3 L185.2,195.6 L187.2,195.1 L188.1,194.1 L187.3,190.6 L190.5,188.7 L196.7,189.4 L198.4,191.6 L203.1,193.3 L210.3,186.3 L219.4,186.6 L224.6,190.8 L233.5,192.4 L236.6,191.4 L237.4,193.5 L239.4,204.1 L237.5,203.1 L235.2,206.0 L229.1,206.6 L228.0,205.5 L221.7,206.7 L220.8,208.2 L219.8,207.6 L218.6,208.7 L221.0,210.3 L220.3,213.6 L218.9,213.8 L218.6,214.5 L219.1,215.2 L218.8,217.0 L215.4,213.3 L214.3,213.7 L213.3,214.6 L213.9,215.3 L214.2,216.4 L212.5,217.3 L207.8,216.2 L206.1,220.7 L202.3,223.4 L198.6,223.6 L196.2,222.2 L192.1,225.2 L188.2,224.4 L185.6,222.1 L184.5,220.6 L183.1,220.7 L182.0,221.2 L182.3,219.1 L177.8,216.3 L177.1,215.8 Z M225.1,264.4 L226.8,266.7 L235.5,266.1 L235.8,257.2 L238.1,254.8 L241.1,253.5 L244.7,254.1 L249.0,252.3 L255.3,243.8 L260.5,247.9 L261.4,250.7 L264.1,251.3 L266.1,258.0 L266.2,267.1 L263.7,284.5 L262.5,284.9 L260.4,284.4 L259.4,281.7 L256.6,280.4 L255.9,278.9 L254.4,276.9 L251.6,284.0 L240.9,277.9 L239.7,278.8 L243.4,286.4 L240.9,286.4 L229.4,274.5 L227.7,270.8 L221.7,266.8 L225.1,264.4 Z M225.1,264.4 L220.5,266.7 L212.3,260.2 L210.9,259.4 L208.2,258.5 L196.1,248.0 L196.7,247.1 L196.6,245.9 L194.9,242.3 L183.5,234.3 L177.7,224.6 L172.0,219.7 L177.1,215.8 L177.8,216.3 L182.3,219.1 L182.0,221.2 L183.1,220.7 L184.5,220.6 L185.6,222.1 L188.2,224.4 L192.1,225.2 L195.6,230.2 L199.3,230.8 L200.2,231.7 L200.3,234.4 L200.7,235.0 L202.3,236.1 L205.7,235.1 L209.9,236.8 L210.1,238.7 L209.8,239.8 L209.2,239.9 L208.6,241.1 L207.2,240.0 L206.5,240.0 L204.9,244.2 L203.4,244.6 L203.1,245.4 L206.1,248.1 L212.6,249.5 L214.0,253.8 L219.2,255.7 L218.4,256.9 L217.9,258.6 L219.3,259.9 L222.3,259.7 L225.1,264.4 Z M193.8,273.8 L194.1,273.7 L198.5,275.9 L197.9,278.0 L192.8,275.1 L193.8,273.8 Z M118.4,88.8 L116.3,88.8 L115.2,90.6 L114.6,90.7 L113.9,95.0 L109.7,99.6 L114.1,107.3 L113.2,108.4 L111.0,108.9 L113.1,111.2 L112.6,115.6 L115.2,117.1 L115.1,123.2 L117.1,126.9 L116.4,130.2 L115.4,129.3 L112.5,127.8 L109.4,128.5 L106.9,125.3 L105.4,115.8 L101.7,114.4 L94.2,103.2 L89.7,99.4 L87.8,99.3 L85.0,99.6 L82.9,97.9 L78.9,92.7 L65.2,80.7 L59.6,69.0 L59.3,64.8 L64.0,62.4 L64.9,63.2 L67.2,62.9 L72.7,65.4 L76.5,69.5 L82.4,71.0 L94.4,70.1 L97.9,72.3 L102.4,70.8 L103.7,70.2 L111.6,77.3 L113.4,84.2 L119.0,86.3 L119.0,87.6 L118.4,88.8 Z M74.8,121.7 L71.2,120.6 L68.8,118.1 L71.1,115.1 L73.0,115.8 L72.3,116.6 L83.0,123.6 L83.8,124.2 L84.3,126.0 L80.8,126.1 L80.6,124.9 L74.8,121.7 Z" />
+                  </g>
+                  <g class="island-region-group is-selected" data-region-shape="jabar" data-region-name="DKI Jakarta &amp; Jawa Barat">
+                    <path class="island-shape" d="M282.0,289.4 L281.5,289.5 L281.4,291.0 L282.9,294.6 L277.1,293.7 L276.4,294.6 L276.4,301.1 L278.0,302.4 L275.4,306.9 L267.9,303.4 L259.3,304.4 L253.4,303.5 L253.0,302.1 L253.8,302.4 L256.0,300.3 L257.8,303.6 L261.3,297.1 L262.6,297.9 L263.7,297.6 L264.5,296.7 L265.8,289.1 L267.6,287.6 L268.5,285.5 L271.3,288.2 L273.7,286.7 L277.2,288.7 L281.3,288.0 L282.0,289.4 Z M282.0,289.4 L286.9,289.4 L285.7,294.7 L283.1,293.8 L282.0,291.2 L281.4,291.0 L281.5,289.5 L282.0,289.4 Z M275.7,306.6 L278.0,302.4 L276.4,301.1 L276.4,298.9 L275.9,297.9 L277.1,293.7 L285.7,294.7 L288.2,285.9 L289.4,286.3 L290.1,287.2 L291.1,287.4 L293.3,286.8 L300.1,292.3 L301.4,292.1 L303.3,291.1 L308.7,294.1 L310.5,292.7 L312.6,292.4 L313.7,292.9 L317.2,297.0 L318.4,302.5 L321.5,303.4 L322.8,302.1 L321.8,309.0 L317.5,310.3 L317.6,313.4 L318.4,313.7 L319.5,313.5 L322.3,320.0 L316.7,320.5 L315.1,322.9 L311.8,322.6 L303.6,321.2 L295.0,316.5 L278.1,314.8 L275.3,313.0 L278.6,306.6 L276.6,306.1 L275.7,306.6 Z" />
+                  </g>
+                  <g class="island-region-group" data-region-shape="jatim" data-region-name="Jateng, DIY &amp; Jatim">
+                    <path class="island-shape" d="M345.6,324.1 L348.2,319.4 L350.4,319.4 L350.3,320.2 L352.7,318.5 L354.0,317.3 L355.0,321.4 L355.9,322.4 L360.6,322.8 L360.3,324.3 L360.1,326.9 L361.6,330.2 L345.6,324.1 Z M322.8,302.1 L323.3,303.1 L325.2,303.8 L326.6,302.6 L328.3,304.1 L331.6,304.5 L336.2,302.8 L342.1,305.2 L349.6,304.2 L353.9,305.9 L359.5,296.3 L361.6,295.6 L363.2,295.5 L365.4,295.8 L365.7,297.4 L366.4,299.1 L367.3,300.2 L368.8,300.9 L370.3,300.8 L371.6,301.2 L373.6,300.4 L374.2,299.6 L375.6,300.0 L378.1,302.2 L375.7,306.0 L376.6,306.4 L376.8,308.2 L375.9,310.9 L373.2,313.8 L367.6,312.0 L366.9,315.0 L368.2,320.7 L369.2,321.4 L370.2,321.4 L370.2,322.1 L370.8,323.4 L369.9,324.9 L367.4,325.1 L367.3,326.7 L366.8,327.6 L363.9,327.5 L363.0,328.6 L362.9,330.4 L361.6,330.2 L360.6,329.3 L360.6,322.8 L355.9,322.4 L355.0,321.4 L354.0,317.3 L352.7,318.5 L350.3,320.2 L350.4,319.4 L348.2,319.4 L346.2,324.2 L331.4,320.5 L325.9,321.4 L322.7,318.5 L322.3,320.0 L319.5,313.5 L318.4,313.7 L317.6,313.4 L317.5,310.3 L321.8,309.0 L322.8,302.1 Z M378.1,302.2 L383.5,302.4 L384.6,304.2 L385.2,304.9 L394.1,305.1 L394.6,304.0 L397.1,311.3 L398.1,310.8 L399.2,311.1 L400.2,312.9 L400.3,318.3 L406.4,321.4 L418.5,321.2 L423.3,318.7 L424.0,319.3 L424.5,320.5 L431.4,322.5 L429.2,334.5 L429.9,336.6 L431.3,338.6 L433.7,339.1 L434.3,340.1 L434.1,340.8 L429.4,340.7 L428.8,338.4 L423.6,338.7 L418.6,335.7 L417.5,336.5 L410.9,334.0 L408.1,331.8 L404.8,331.8 L397.0,334.9 L383.5,331.8 L382.1,332.1 L379.7,331.3 L377.7,333.5 L362.9,330.4 L363.0,328.6 L363.9,327.5 L366.8,327.6 L367.3,326.7 L367.4,325.1 L369.9,324.9 L370.8,323.4 L370.2,322.1 L370.2,321.4 L369.2,321.4 L368.2,320.7 L366.9,315.0 L367.6,312.0 L373.2,313.8 L375.9,310.9 L376.8,308.2 L376.6,306.4 L375.7,306.0 L378.1,302.2 Z M415.7,304.8 L418.8,304.7 L421.0,304.3 L425.1,306.6 L420.4,308.3 L420.5,309.6 L416.5,309.1 L415.1,309.4 L414.4,310.1 L414.0,311.5 L397.4,309.9 L397.3,307.6 L400.4,305.0 L415.7,304.8 Z M451.7,305.9 L450.7,305.4 L449.4,305.3 L449.6,306.7 L448.2,306.8 L445.8,305.6 L446.5,304.8 L446.9,303.6 L449.7,303.8 L450.5,304.0 L452.7,305.1 L452.4,306.2 L451.7,305.9 Z" />
+                  </g>
+                  <g class="island-region-group" data-region-shape="kalimantan" data-region-name="Kalimantan &amp; IKN">
+                    <path class="island-shape" d="M456.5,197.1 L454.3,202.7 L456.1,206.6 L455.8,211.3 L455.8,211.3 L457.7,211.7 L458.2,217.9 L461.1,216.4 L464.9,216.5 L466.2,216.5 L472.1,218.2 L471.2,221.2 L470.6,220.2 L469.6,219.9 L468.8,220.4 L467.2,220.7 L467.9,221.3 L468.9,221.7 L468.4,227.3 L466.5,229.7 L463.4,228.1 L465.4,232.1 L464.6,233.2 L464.7,234.5 L463.0,235.1 L462.0,236.6 L460.7,241.5 L435.7,252.5 L434.5,242.0 L429.5,238.5 L429.6,237.1 L429.4,236.4 L433.2,231.0 L432.3,230.0 L433.3,228.7 L433.7,227.1 L434.6,227.4 L434.3,226.1 L437.4,224.3 L437.9,223.5 L438.3,221.5 L442.8,217.1 L446.8,214.4 L447.7,214.7 L447.8,213.1 L448.2,211.7 L449.9,211.5 L448.3,206.7 L448.8,203.3 L450.0,199.2 L456.5,197.1 Z M467.4,247.1 L463.2,250.1 L462.1,249.5 L462.9,245.8 L461.5,242.8 L463.6,235.5 L464.9,234.8 L466.3,233.7 L467.4,247.1 Z M469.4,239.3 L469.1,241.8 L468.4,242.2 L468.0,238.4 L468.9,237.7 L469.8,237.8 L469.4,239.3 Z M426.7,144.5 L425.0,149.3 L422.5,149.6 L421.5,151.2 L420.6,151.6 L421.3,155.4 L419.7,158.8 L413.3,165.5 L408.6,167.1 L409.7,168.2 L411.2,169.0 L411.6,171.5 L409.8,175.3 L407.7,178.3 L407.8,180.8 L405.9,180.4 L398.6,182.7 L395.6,185.0 L389.9,185.8 L388.8,184.0 L387.9,183.6 L383.2,187.5 L382.2,186.7 L382.2,188.5 L376.8,190.7 L374.2,196.4 L372.8,195.8 L371.5,196.5 L368.4,200.5 L367.8,200.1 L366.9,200.4 L367.1,201.5 L364.3,201.4 L361.9,203.2 L362.0,203.9 L363.1,204.9 L364.2,203.9 L364.8,204.4 L364.3,209.4 L365.6,209.6 L366.4,210.5 L365.3,215.1 L367.9,224.1 L358.1,230.4 L356.4,226.6 L350.4,229.1 L347.1,215.1 L347.2,210.0 L343.5,207.2 L345.9,204.0 L346.4,197.4 L343.7,194.7 L344.4,193.4 L340.8,190.9 L340.1,190.6 L338.7,191.0 L337.4,189.1 L334.4,188.2 L333.9,189.7 L331.9,189.1 L330.7,187.3 L330.8,184.5 L338.3,187.2 L338.3,186.2 L337.6,185.4 L339.1,185.1 L328.5,182.2 L327.8,177.0 L329.8,176.0 L329.4,170.2 L327.4,166.6 L325.4,165.6 L324.4,165.5 L324.3,158.9 L322.9,155.8 L325.6,152.3 L325.3,151.3 L324.3,149.4 L326.7,146.1 L327.2,142.3 L331.0,139.6 L332.5,134.4 L337.5,133.1 L336.8,135.9 L339.2,137.5 L338.9,138.3 L338.8,140.1 L341.4,142.7 L342.1,144.2 L344.1,144.3 L344.7,144.9 L344.9,146.4 L349.1,148.9 L350.8,152.4 L356.4,155.2 L366.8,151.8 L381.3,152.3 L381.9,151.1 L383.2,149.9 L386.5,149.6 L388.3,143.5 L393.3,141.2 L403.5,141.4 L404.6,142.0 L402.9,144.5 L409.5,145.1 L411.5,146.9 L413.7,146.1 L416.1,148.1 L422.3,143.6 L426.7,144.5 Z M339.6,191.0 L340.7,191.1 L340.9,193.4 L341.2,193.8 L335.7,197.0 L334.1,196.5 L335.5,190.5 L339.6,191.0 Z M421.1,152.8 L421.1,152.7 L420.6,151.6 L421.5,151.2 L422.5,149.6 L425.0,149.3 L425.6,145.0 L427.2,143.8 L430.6,142.4 L433.1,143.9 L433.7,143.9 L436.4,139.3 L436.5,137.2 L436.2,136.6 L439.7,134.6 L438.2,128.3 L446.6,123.5 L446.6,122.8 L445.2,121.3 L444.2,121.6 L443.9,117.1 L447.6,112.7 L448.4,114.0 L449.7,113.9 L452.9,110.4 L452.1,109.6 L452.4,107.4 L453.0,105.7 L453.5,104.9 L454.1,105.6 L454.6,105.2 L453.2,101.9 L454.0,96.9 L453.0,96.1 L455.3,91.4 L456.9,89.7 L458.0,90.0 L459.0,87.0 L463.0,89.0 L464.6,87.0 L466.6,87.4 L468.3,87.0 L470.5,88.6 L472.4,86.6 L473.4,88.0 L485.5,87.2 L490.8,91.2 L490.8,92.5 L488.7,91.6 L489.0,92.6 L495.7,98.6 L490.7,98.7 L490.2,102.3 L481.5,102.1 L483.4,101.8 L484.8,102.1 L485.4,104.6 L488.7,106.4 L486.9,110.4 L489.0,110.5 L489.9,111.8 L489.3,112.8 L492.7,112.7 L491.4,115.6 L494.5,115.9 L492.6,117.8 L494.0,118.0 L495.7,118.7 L495.8,120.2 L496.3,121.3 L501.7,127.3 L501.4,128.3 L500.3,129.4 L494.8,129.5 L494.7,131.4 L494.9,131.5 L496.0,131.0 L498.3,136.7 L499.2,137.1 L500.7,137.1 L501.0,138.4 L502.3,140.0 L519.1,151.8 L515.3,156.2 L513.7,155.6 L513.0,155.1 L507.2,156.1 L501.2,154.2 L497.9,149.9 L500.6,156.6 L498.3,155.5 L496.6,156.2 L495.2,157.1 L492.3,162.3 L490.0,168.7 L490.7,172.3 L488.7,176.4 L489.5,180.4 L488.6,182.1 L487.7,182.7 L486.1,182.8 L485.5,189.2 L480.7,194.9 L479.3,196.0 L477.0,196.5 L475.4,193.0 L476.0,191.0 L475.3,192.0 L474.9,193.3 L475.7,194.0 L476.1,198.0 L472.9,199.1 L472.0,199.7 L471.6,200.7 L472.2,202.5 L466.2,206.1 L470.0,205.9 L470.2,211.0 L470.1,211.6 L468.7,212.1 L472.8,214.1 L472.4,216.8 L472.1,218.2 L466.2,216.5 L464.9,216.5 L461.1,216.4 L458.2,217.9 L457.7,211.7 L455.8,211.3 L455.8,211.3 L456.1,206.6 L454.2,201.3 L458.3,194.2 L449.6,187.6 L446.4,177.6 L447.8,172.3 L441.0,175.4 L440.1,172.4 L439.7,170.7 L438.0,169.9 L438.7,167.9 L439.9,165.9 L444.4,164.5 L441.9,157.8 L441.0,156.7 L440.3,156.5 L433.2,159.5 L430.7,162.1 L426.8,161.4 L424.7,158.2 L419.7,158.8 L421.1,152.8 Z M494.9,99.4 L496.5,99.9 L493.6,101.9 L490.0,99.9 L490.7,98.8 L493.0,98.8 L494.9,99.4 Z M498.2,91.2 L498.6,92.0 L498.6,93.1 L497.4,93.8 L494.7,91.9 L494.3,91.4 L496.9,90.5 L498.2,91.2 Z M486.2,102.5 L488.4,103.2 L490.7,104.6 L485.2,104.2 L484.7,103.3 L485.0,102.8 L486.2,102.5 Z M494.8,94.4 L493.6,95.1 L492.3,94.1 L492.0,92.8 L492.9,91.6 L493.8,91.7 L495.2,93.1 L494.8,94.4 Z M491.7,105.3 L492.6,105.3 L493.5,105.8 L493.3,108.9 L492.5,108.6 L491.2,107.5 L490.7,106.1 L491.7,105.3 Z M359.3,229.8 L367.9,224.1 L365.3,215.1 L366.4,210.5 L365.6,209.6 L364.3,209.4 L364.8,204.4 L364.2,203.9 L363.1,204.9 L362.0,203.9 L361.9,203.2 L364.3,201.4 L367.1,201.5 L366.9,200.4 L367.8,200.1 L368.4,200.5 L371.5,196.5 L372.8,195.8 L374.2,196.4 L376.8,190.7 L382.2,188.5 L382.2,186.7 L383.2,187.5 L387.9,183.6 L388.8,184.0 L389.9,185.8 L395.6,185.0 L398.6,182.7 L405.9,180.4 L407.8,180.8 L407.7,178.3 L409.8,175.3 L411.6,171.5 L411.2,169.0 L409.7,168.2 L408.6,167.1 L413.3,165.5 L419.7,158.8 L424.7,158.2 L426.8,161.4 L430.7,162.1 L433.2,159.5 L441.0,156.7 L444.4,164.5 L439.9,165.9 L438.7,167.9 L438.0,169.9 L439.7,170.7 L440.1,172.4 L441.0,175.4 L447.8,172.3 L446.4,177.6 L449.6,187.6 L458.3,194.2 L457.0,195.5 L456.5,197.1 L450.0,199.2 L448.8,203.3 L448.3,206.7 L449.9,211.5 L448.2,211.7 L447.8,213.1 L447.7,214.7 L446.8,214.4 L442.8,217.1 L438.3,221.5 L437.9,223.5 L437.4,224.3 L434.3,226.1 L429.5,238.5 L424.2,236.4 L418.8,238.4 L416.9,238.7 L414.6,238.4 L414.9,232.9 L414.1,232.7 L412.2,233.1 L411.8,234.0 L410.1,235.1 L403.9,229.4 L403.7,230.1 L402.3,231.6 L402.5,232.4 L403.6,232.8 L396.4,237.4 L394.7,238.3 L388.9,235.8 L381.8,240.5 L380.4,240.3 L379.7,239.7 L380.8,231.0 L380.3,229.3 L379.0,227.3 L375.2,230.0 L371.7,228.0 L364.3,231.0 L362.9,230.5 L361.0,229.3 L359.3,229.8 Z" />
+                  </g>
+                  <g class="island-region-group" data-region-shape="sulawesi" data-region-name="Sulawesi">
+                    <path class="island-shape" d="M580.9,151.5 L586.3,151.9 L593.7,155.9 L595.6,153.0 L598.9,153.7 L603.8,158.9 L606.2,159.4 L605.6,165.3 L601.8,165.4 L598.0,161.8 L585.2,161.7 L573.7,163.7 L571.8,161.6 L569.0,161.3 L568.3,161.0 L568.2,162.1 L564.7,162.5 L564.8,160.6 L562.8,160.1 L561.2,158.3 L563.7,155.8 L575.0,152.9 L575.9,153.4 L576.7,154.4 L580.9,151.5 Z M557.7,226.5 L559.5,225.4 L560.6,227.3 L561.2,229.1 L564.1,230.9 L570.5,227.4 L573.4,224.1 L576.1,228.4 L577.3,228.9 L579.0,228.9 L582.6,232.3 L583.0,236.6 L584.5,237.0 L584.9,237.5 L584.5,238.6 L583.7,237.8 L583.5,237.0 L582.7,236.7 L581.9,237.4 L583.1,238.8 L581.1,241.4 L586.0,244.1 L587.3,246.7 L590.3,247.0 L589.0,248.5 L590.1,249.2 L589.7,251.5 L590.9,252.0 L592.6,252.0 L593.6,251.4 L592.2,250.1 L593.6,250.1 L594.8,256.3 L593.5,257.6 L592.2,256.9 L590.5,255.2 L591.7,258.8 L588.6,256.6 L578.9,259.4 L577.8,261.5 L577.8,262.8 L578.2,263.9 L579.4,264.7 L578.8,265.3 L577.2,266.3 L568.9,264.2 L566.8,262.2 L566.9,260.3 L569.6,250.1 L567.6,249.3 L564.5,248.6 L555.6,239.8 L555.2,238.2 L559.0,233.2 L559.1,231.0 L559.6,228.2 L559.4,227.6 L557.7,226.5 Z M596.1,269.9 L595.9,272.1 L597.3,270.9 L600.8,274.2 L599.2,276.0 L594.5,276.9 L593.7,277.7 L594.6,278.3 L594.6,279.2 L593.1,281.0 L592.7,281.8 L591.7,280.6 L590.1,281.6 L589.3,281.5 L588.5,279.4 L588.2,277.6 L592.6,273.0 L592.9,272.2 L591.6,271.6 L593.9,264.1 L593.4,262.1 L593.7,260.4 L594.9,257.9 L597.4,256.2 L600.7,262.9 L600.5,264.1 L599.9,265.1 L599.5,263.2 L598.6,262.8 L597.4,264.5 L596.5,265.0 L596.1,269.9 Z M583.3,272.0 L583.5,270.4 L584.7,269.9 L583.5,265.1 L584.5,263.3 L590.2,260.8 L591.4,261.3 L592.0,266.1 L588.6,271.8 L589.6,273.3 L589.7,275.1 L587.8,276.8 L587.4,273.9 L586.3,276.1 L584.3,275.8 L582.6,275.8 L583.3,272.0 Z M573.6,273.1 L574.6,269.8 L577.0,270.1 L578.5,271.9 L578.3,273.3 L578.1,277.1 L577.9,277.4 L576.2,277.5 L573.6,273.1 Z M596.7,249.0 L601.5,250.3 L598.9,254.0 L595.6,250.9 L596.3,250.2 L596.7,249.0 Z M530.0,188.3 L530.3,191.5 L531.0,194.2 L530.4,196.3 L527.7,197.5 L529.3,199.4 L531.7,198.9 L532.8,199.9 L532.1,200.6 L532.3,201.6 L534.1,205.8 L536.1,205.9 L536.8,206.4 L535.5,211.3 L538.6,209.6 L545.0,211.4 L546.4,208.2 L552.2,214.4 L563.9,217.4 L571.5,220.9 L572.3,222.1 L573.4,224.1 L570.5,227.4 L564.1,230.9 L561.2,229.1 L560.6,227.3 L559.5,225.4 L557.7,226.5 L559.5,224.8 L559.5,223.9 L554.2,222.3 L551.6,222.8 L550.3,223.4 L542.3,228.9 L543.7,231.2 L543.7,232.8 L546.0,233.5 L546.4,235.2 L547.2,244.0 L545.6,246.2 L545.2,247.1 L545.4,249.9 L545.0,250.8 L546.1,255.5 L545.2,257.2 L547.2,261.8 L545.9,265.2 L545.0,265.3 L544.3,266.0 L543.7,271.3 L545.3,274.6 L546.2,275.1 L546.8,277.1 L547.3,280.2 L544.4,278.3 L540.0,279.8 L537.1,279.0 L534.3,282.0 L528.7,279.2 L527.7,279.9 L526.2,276.5 L531.6,254.9 L531.5,249.0 L528.1,243.5 L529.1,240.0 L524.9,237.9 L517.8,240.6 L514.9,231.6 L517.1,227.5 L514.7,227.1 L514.6,225.4 L515.8,222.3 L516.8,223.4 L518.6,222.7 L521.7,219.6 L523.4,210.3 L526.1,208.4 L524.7,204.3 L525.1,196.4 L530.0,188.3 Z M549.1,287.6 L547.8,295.5 L547.2,284.1 L547.5,283.5 L548.5,284.6 L548.6,286.1 L549.1,287.6 Z M530.0,188.3 L533.4,184.4 L536.3,188.3 L534.0,181.1 L535.1,175.3 L531.0,171.9 L533.2,171.8 L535.5,173.8 L536.5,171.9 L536.1,169.7 L534.3,167.9 L536.8,167.2 L535.7,164.9 L537.0,162.5 L538.7,162.4 L539.5,161.9 L539.4,160.0 L539.0,158.9 L543.1,156.4 L543.4,153.2 L545.4,152.6 L545.0,155.2 L549.8,156.8 L553.9,151.7 L554.8,146.2 L556.6,146.0 L557.5,145.6 L562.5,147.7 L566.6,146.2 L566.3,149.0 L567.3,150.2 L568.8,151.0 L576.1,150.3 L576.5,151.5 L577.1,151.8 L580.9,151.5 L576.7,154.4 L575.9,153.4 L575.0,152.9 L563.7,155.8 L561.2,158.3 L562.8,160.1 L564.8,160.6 L564.7,162.5 L556.1,164.1 L552.2,161.9 L550.4,161.7 L548.9,161.8 L545.7,162.9 L544.5,163.7 L541.7,167.4 L538.8,175.1 L539.7,183.9 L544.7,190.4 L546.6,189.6 L547.5,190.9 L548.4,191.0 L552.0,199.1 L552.8,198.4 L554.9,198.1 L560.2,199.2 L563.8,193.0 L570.6,187.3 L570.9,188.3 L570.6,189.3 L576.3,191.0 L577.4,189.9 L579.3,190.3 L581.2,187.0 L595.0,186.5 L594.3,185.7 L592.0,185.3 L593.0,184.0 L598.8,182.8 L604.5,184.5 L604.0,184.7 L605.4,186.5 L603.4,191.7 L601.7,192.0 L598.6,187.9 L597.8,188.5 L597.7,189.1 L592.6,190.0 L591.0,193.6 L584.9,200.5 L574.9,204.1 L571.2,209.2 L570.2,209.5 L568.9,209.4 L566.7,206.6 L563.7,206.5 L564.1,209.1 L565.2,209.6 L566.1,209.2 L568.6,213.7 L569.8,214.0 L571.1,213.8 L573.9,216.0 L577.9,223.1 L577.4,224.1 L583.5,228.0 L583.2,228.8 L582.1,230.1 L586.7,233.2 L583.3,234.9 L581.0,230.3 L576.1,228.4 L571.5,220.9 L557.1,214.9 L552.2,214.4 L546.4,208.2 L545.0,211.4 L538.6,209.6 L535.5,211.3 L536.8,206.4 L536.1,205.9 L534.1,205.8 L532.3,201.6 L532.1,200.6 L532.8,199.9 L531.7,198.9 L529.3,199.4 L527.7,197.5 L530.4,196.3 L531.0,194.2 L530.3,191.5 L530.0,188.3 Z M599.9,203.3 L598.7,202.7 L598.6,202.3 L599.8,201.5 L600.2,200.9 L599.7,197.2 L594.0,202.6 L592.6,198.4 L594.8,194.6 L600.2,194.1 L601.4,198.6 L602.1,198.0 L603.6,195.5 L607.4,196.6 L605.5,201.0 L602.4,199.0 L599.9,203.3 Z M605.8,203.7 L607.2,200.9 L608.5,204.4 L607.8,205.1 L606.1,204.8 L605.8,203.7 Z M575.7,180.5 L575.7,181.7 L570.8,182.5 L571.4,181.2 L572.6,180.0 L575.7,180.5 Z M605.6,165.3 L606.2,159.4 L603.8,158.9 L598.9,153.7 L608.3,154.2 L610.8,155.0 L611.8,155.5 L618.6,153.7 L621.9,151.9 L622.9,149.7 L622.6,149.3 L627.2,148.6 L626.3,145.5 L632.0,143.3 L632.3,142.2 L631.5,141.2 L635.2,137.8 L640.0,142.6 L636.8,145.3 L636.5,146.6 L635.7,149.5 L633.0,153.1 L628.0,156.9 L625.9,162.5 L611.7,165.6 L605.6,165.3 Z M667.9,87.2 L668.4,85.4 L668.5,84.2 L669.1,83.6 L670.2,83.8 L672.3,88.9 L669.9,91.1 L669.3,94.1 L668.1,94.0 L667.5,93.3 L668.8,91.9 L669.8,89.5 L668.4,88.9 L667.9,87.2 Z M647.8,103.9 L648.4,105.5 L647.6,106.4 L645.4,105.3 L643.5,99.7 L645.1,99.9 L647.8,103.9 Z" />
+                  </g>
+                  <g class="island-region-group" data-region-shape="timur" data-region-name="Bali, Nusra, Maluku &amp; Papua">
+                    <path class="island-shape" d="M884.9,200.6 L899.5,206.4 L903.2,209.7 L903.9,209.5 L905.8,209.9 L921.5,217.7 L926.8,216.7 L930.9,218.9 L932.1,219.1 L932.3,218.0 L934.8,218.9 L936.9,218.9 L939.2,220.0 L938.6,222.4 L944.5,221.9 L944.5,293.7 L941.7,301.5 L942.8,304.3 L944.5,304.8 L944.5,348.2 L942.1,347.5 L941.1,346.5 L931.8,335.6 L923.4,328.5 L912.5,330.1 L911.3,329.6 L910.2,328.0 L907.2,328.9 L905.6,330.0 L904.6,331.5 L903.5,330.2 L902.8,329.0 L904.5,327.3 L904.0,326.7 L904.4,324.5 L906.1,323.6 L908.3,318.3 L905.3,317.1 L904.8,316.3 L904.0,314.0 L899.7,310.8 L906.7,311.7 L914.1,310.7 L913.3,310.9 L912.8,310.1 L913.3,309.2 L912.5,307.8 L902.5,302.7 L902.4,301.2 L894.7,294.5 L891.6,286.2 L891.6,284.9 L893.4,284.7 L894.6,284.1 L896.3,281.8 L897.5,283.3 L900.0,281.0 L902.7,282.0 L903.6,281.1 L904.3,281.0 L907.2,285.5 L906.2,284.9 L905.7,284.2 L906.1,283.5 L906.1,282.9 L904.4,280.9 L903.5,281.1 L902.7,282.0 L900.9,280.9 L897.5,283.2 L896.1,281.8 L895.4,283.1 L894.8,282.3 L896.2,281.1 L899.3,280.2 L898.4,280.1 L895.9,279.6 L891.4,281.2 L891.2,277.0 L889.7,276.8 L888.2,278.6 L886.3,275.9 L889.4,273.6 L890.1,271.2 L881.5,275.2 L881.7,274.4 L880.3,272.9 L877.8,271.6 L879.1,271.1 L882.7,261.5 L881.2,256.7 L881.8,254.5 L882.5,252.4 L866.9,252.2 L870.4,233.0 L878.2,230.0 L891.1,230.1 L895.3,227.1 L895.1,225.2 L893.1,222.0 L883.4,211.8 L884.9,200.6 Z M897.4,331.6 L892.2,333.9 L879.7,334.0 L883.9,323.9 L887.5,318.7 L889.4,317.1 L891.0,316.1 L893.9,315.0 L899.4,314.1 L907.4,318.0 L903.7,326.9 L897.4,331.6 Z M906.8,311.0 L901.3,309.3 L897.2,305.8 L904.1,303.9 L912.5,307.9 L913.3,311.1 L909.9,309.8 L909.1,310.9 L906.8,311.0 Z M897.7,332.0 L899.4,330.6 L899.6,329.6 L901.1,329.4 L902.3,328.8 L904.4,332.1 L904.1,333.6 L900.8,333.7 L897.1,332.7 L897.7,332.0 Z M891.2,284.2 L890.0,283.8 L889.8,282.8 L891.9,281.6 L895.2,280.9 L896.0,279.7 L898.9,280.3 L893.9,282.0 L894.4,284.1 L892.2,284.6 L891.2,284.2 Z M887.8,281.8 L887.4,280.0 L887.8,279.1 L891.0,277.1 L890.9,281.2 L890.1,282.3 L888.4,282.4 L887.8,281.8 Z M889.2,272.3 L889.4,273.5 L886.2,275.4 L886.8,277.9 L885.7,277.1 L884.1,275.3 L888.4,271.2 L889.7,271.1 L890.0,271.2 L889.2,272.3 Z M492.8,336.1 L492.9,337.1 L494.9,337.2 L496.1,340.3 L505.0,339.0 L505.0,337.7 L501.8,335.8 L501.4,335.0 L499.5,335.3 L496.6,333.4 L494.0,330.9 L494.6,329.4 L498.5,327.8 L502.7,329.0 L502.7,330.2 L503.4,331.5 L505.9,333.5 L509.3,331.0 L512.6,331.9 L512.9,335.8 L515.5,331.8 L517.3,331.7 L519.5,332.3 L520.1,338.7 L520.9,338.8 L522.5,338.6 L522.4,339.8 L522.0,340.8 L514.5,339.8 L514.2,341.0 L516.2,341.2 L517.6,341.1 L518.4,341.9 L517.6,342.5 L515.9,342.4 L514.7,341.6 L508.4,343.4 L507.1,342.5 L508.0,338.8 L502.2,343.3 L493.8,344.1 L492.1,345.3 L488.6,346.6 L487.1,346.7 L484.7,346.0 L481.0,347.8 L475.4,345.2 L476.9,341.6 L476.1,340.7 L475.9,339.4 L476.4,337.8 L477.4,336.8 L483.0,333.5 L485.2,334.0 L488.2,335.5 L489.2,334.1 L489.8,334.3 L491.6,334.2 L492.7,334.8 L492.8,336.1 Z M468.8,344.8 L464.7,343.0 L461.8,343.7 L457.9,340.7 L462.7,340.3 L462.5,334.9 L468.5,330.4 L475.2,333.1 L471.2,341.4 L472.3,343.5 L470.6,344.1 L470.1,343.7 L470.5,342.2 L469.6,342.3 L468.8,344.8 Z M491.8,329.2 L493.6,329.2 L494.0,329.6 L490.9,333.9 L489.7,333.2 L489.9,330.0 L490.7,329.4 L491.8,329.2 Z M688.3,155.9 L691.9,154.5 L691.8,153.2 L692.9,150.7 L696.5,150.0 L697.1,148.6 L696.7,147.8 L695.4,147.8 L695.0,147.2 L695.9,146.5 L696.4,145.4 L702.2,141.8 L707.2,141.3 L706.5,151.0 L697.2,156.2 L699.3,159.0 L706.6,161.1 L706.3,165.1 L708.7,165.6 L709.6,166.6 L694.0,162.4 L692.8,162.4 L691.6,162.9 L691.5,164.1 L690.8,165.7 L693.0,176.9 L700.0,188.8 L693.3,184.5 L692.0,181.3 L690.6,178.7 L686.7,175.7 L688.1,165.6 L687.7,164.9 L685.9,164.7 L684.1,161.0 L684.5,158.5 L684.5,157.6 L685.6,157.0 L686.3,155.6 L684.8,154.9 L683.8,155.1 L683.1,151.2 L682.0,151.8 L681.6,150.9 L685.1,137.6 L690.1,131.3 L694.6,129.7 L690.3,134.5 L690.2,136.6 L693.7,138.7 L693.8,143.2 L691.2,149.5 L686.0,152.9 L688.3,155.9 Z M634.1,209.0 L633.1,208.9 L632.7,208.3 L623.7,210.8 L623.0,204.8 L626.1,203.3 L636.8,205.7 L637.8,204.3 L639.2,205.1 L640.9,205.2 L641.5,206.2 L641.3,208.3 L634.1,209.0 Z M683.6,205.0 L681.8,203.8 L681.9,200.3 L687.7,197.5 L696.5,202.9 L696.3,204.1 L695.2,204.8 L683.6,205.0 Z M698.7,133.0 L699.2,131.5 L697.6,127.1 L700.3,123.2 L704.2,120.5 L705.5,122.5 L706.7,123.8 L705.4,128.8 L703.5,131.6 L698.7,133.0 Z M680.9,182.9 L679.4,180.8 L680.8,177.9 L681.8,178.6 L682.7,179.7 L683.2,178.3 L684.3,177.7 L685.8,178.7 L687.2,180.6 L685.5,183.6 L691.4,186.7 L690.7,187.6 L689.3,188.2 L687.3,188.0 L686.6,186.9 L686.6,186.1 L684.9,186.6 L683.1,187.5 L682.4,186.0 L683.1,184.4 L682.7,183.8 L680.9,182.9 Z M654.6,208.7 L644.0,209.2 L643.8,208.3 L641.7,207.1 L642.5,206.1 L660.1,206.8 L661.1,207.3 L659.7,208.0 L654.6,208.7 Z M654.6,219.0 L651.9,212.0 L652.2,210.8 L652.9,209.9 L654.2,210.5 L653.9,213.9 L654.7,215.5 L655.9,218.4 L655.4,219.5 L654.6,219.0 Z M679.0,179.8 L678.8,181.2 L676.2,181.7 L676.7,176.7 L678.5,176.5 L679.1,177.1 L679.0,179.8 Z M748.0,238.8 L747.5,239.3 L748.9,241.0 L747.9,246.6 L732.1,238.9 L730.4,236.1 L722.2,235.7 L723.5,237.5 L722.9,238.7 L711.8,236.5 L711.8,233.9 L710.5,233.5 L706.1,238.0 L702.0,238.5 L698.7,234.0 L697.1,233.6 L696.3,232.9 L697.0,232.1 L696.9,230.9 L696.0,231.0 L694.9,232.1 L694.3,234.5 L694.1,236.2 L691.5,240.1 L690.7,233.3 L693.1,230.9 L695.1,230.9 L696.4,227.0 L708.7,227.0 L711.6,226.5 L713.1,225.6 L715.0,228.9 L721.6,225.4 L732.1,229.5 L738.5,229.1 L743.4,232.7 L744.7,237.6 L747.4,237.6 L748.0,238.8 Z M654.6,235.6 L654.9,233.2 L656.6,232.0 L657.1,232.9 L658.9,233.3 L658.9,232.5 L660.3,231.6 L669.8,230.9 L675.9,234.1 L675.4,234.7 L674.5,234.8 L674.8,236.1 L675.3,236.9 L678.9,236.9 L678.7,238.4 L678.7,241.1 L678.1,242.4 L667.8,246.3 L658.4,241.8 L654.6,235.6 Z M754.1,321.1 L753.3,320.5 L755.7,316.1 L757.2,315.1 L757.8,315.5 L761.5,311.4 L761.2,310.0 L762.5,309.3 L763.7,309.1 L763.8,310.3 L765.1,310.1 L765.5,311.2 L763.8,311.3 L763.5,311.7 L763.6,312.8 L764.3,313.9 L763.9,317.6 L763.2,319.5 L758.5,323.5 L757.7,325.1 L757.8,326.0 L753.3,326.1 L754.1,321.1 Z M650.8,326.3 L651.2,324.4 L650.8,323.5 L653.6,319.7 L658.2,321.0 L667.0,317.9 L671.0,321.2 L665.4,322.8 L663.6,325.8 L655.8,324.2 L650.8,326.3 Z M817.6,300.8 L816.3,302.8 L815.6,304.4 L814.5,304.7 L813.1,305.5 L810.6,303.7 L811.9,296.6 L811.1,291.0 L818.1,296.1 L819.4,299.3 L818.5,300.6 L817.6,300.8 Z M814.6,288.7 L819.6,286.1 L820.3,286.5 L821.9,286.6 L824.3,289.5 L823.3,293.6 L819.8,294.5 L815.7,291.8 L814.6,288.7 Z M823.9,284.8 L824.1,285.6 L823.0,287.2 L819.6,286.1 L816.1,288.3 L815.0,285.7 L816.3,283.2 L814.3,283.0 L813.4,282.3 L813.9,281.4 L815.9,282.4 L818.0,279.1 L819.4,279.3 L823.9,284.8 Z M698.4,241.5 L698.8,243.0 L698.1,243.7 L696.8,244.1 L695.6,244.1 L696.1,242.4 L693.5,244.0 L693.0,244.7 L691.9,244.5 L691.5,243.4 L691.5,242.8 L693.6,241.0 L696.5,240.9 L697.2,239.7 L698.7,239.1 L699.9,241.2 L699.8,241.9 L698.4,241.5 Z M727.8,327.2 L727.1,327.5 L726.2,327.2 L723.7,324.4 L723.9,323.2 L724.3,322.7 L725.6,322.3 L728.9,323.3 L727.8,327.2 Z M788.3,283.6 L792.1,273.6 L793.3,273.9 L792.2,279.0 L789.3,282.6 L788.0,286.7 L787.5,285.7 L788.3,283.6 Z M751.3,257.6 L760.8,257.0 L760.0,258.7 L758.4,259.2 L756.5,259.5 L755.6,258.8 L752.9,258.2 L751.0,258.9 L750.4,258.2 L751.3,257.6 Z M784.0,282.9 L783.2,282.0 L783.0,280.6 L783.9,279.9 L786.2,283.5 L786.4,284.7 L785.8,286.4 L784.7,286.5 L783.5,285.8 L784.0,283.9 L784.0,282.9 Z M814.6,291.0 L817.4,293.1 L815.9,294.3 L812.7,291.5 L811.6,288.4 L813.0,288.4 L813.6,288.0 L814.6,291.0 Z M817.0,293.5 L818.1,293.0 L820.7,295.1 L819.8,298.0 L816.7,295.4 L816.2,294.6 L817.0,293.5 Z M689.0,329.0 L695.5,329.6 L694.6,330.1 L694.1,331.3 L692.4,331.1 L689.0,329.0 Z M752.9,329.6 L746.7,332.4 L751.9,327.7 L752.8,328.4 L754.5,328.5 L754.0,329.3 L752.9,329.6 Z M821.7,279.6 L823.7,280.5 L823.3,282.3 L821.1,282.3 L819.8,280.9 L819.6,280.2 L819.5,279.4 L821.7,279.6 Z M820.7,276.6 L822.8,279.3 L821.5,279.6 L819.1,278.9 L819.0,276.5 L820.0,276.9 L820.7,276.6 Z M768.6,310.4 L765.1,309.5 L769.2,309.1 L770.0,310.8 L769.6,311.8 L768.8,311.3 L768.6,310.4 Z M821.9,226.3 L822.5,227.7 L822.6,229.2 L823.8,229.6 L824.2,228.6 L825.5,227.7 L825.8,234.5 L830.4,236.8 L837.4,236.9 L840.3,233.1 L846.4,229.0 L848.3,223.6 L851.6,222.5 L852.3,222.0 L854.2,215.7 L855.9,214.3 L862.1,215.1 L866.1,212.6 L870.4,212.1 L871.6,211.4 L871.7,210.3 L869.2,206.5 L879.6,201.0 L884.3,199.9 L884.6,207.7 L883.7,209.6 L883.4,211.8 L893.1,222.0 L895.1,225.2 L895.3,227.1 L891.1,230.1 L878.2,230.0 L870.4,233.0 L866.9,252.2 L882.5,252.4 L881.8,254.5 L881.2,256.7 L882.7,261.5 L879.6,268.2 L878.3,267.8 L876.8,271.1 L875.5,269.9 L876.1,266.7 L873.7,269.1 L872.9,268.4 L873.4,267.7 L874.5,267.5 L874.1,266.1 L870.9,268.3 L868.4,264.3 L868.0,266.1 L867.3,267.1 L864.0,264.8 L859.7,264.8 L850.1,261.0 L846.8,258.7 L850.9,252.6 L847.9,252.8 L843.9,252.6 L842.1,247.4 L840.6,246.6 L813.3,237.3 L817.5,231.8 L817.7,230.9 L817.5,229.8 L821.9,226.3 Z M844.4,191.6 L843.8,190.6 L843.1,187.7 L842.0,187.7 L841.1,188.9 L836.6,186.3 L835.4,183.9 L845.3,185.2 L851.1,191.8 L852.9,191.3 L854.2,192.5 L855.3,192.6 L850.6,195.0 L846.0,194.5 L845.3,194.4 L844.4,193.7 L844.4,191.6 Z M855.4,204.9 L863.3,205.3 L864.8,206.0 L864.4,207.0 L853.0,208.3 L842.3,204.4 L837.7,204.1 L837.0,202.8 L852.0,203.6 L854.2,204.6 L855.4,204.9 Z M827.8,193.2 L826.6,193.6 L825.5,192.9 L824.7,191.5 L824.7,190.5 L825.6,189.5 L826.4,189.6 L827.7,190.3 L827.8,193.2 Z M589.3,334.1 L594.7,331.6 L595.2,330.1 L591.7,330.4 L592.4,329.4 L592.5,328.4 L593.4,328.3 L594.1,327.5 L596.2,329.0 L597.0,332.5 L595.9,333.1 L595.3,332.7 L594.4,333.8 L594.6,335.0 L592.6,334.6 L593.5,337.8 L584.6,341.0 L579.7,340.5 L573.8,343.3 L565.4,341.7 L564.0,344.2 L557.9,344.8 L554.6,342.2 L552.7,343.3 L549.1,341.6 L544.8,342.5 L543.3,342.3 L542.1,341.3 L537.4,342.4 L535.2,341.4 L534.8,340.6 L535.0,339.0 L534.8,337.4 L537.0,335.3 L547.2,330.9 L557.6,333.0 L567.7,338.2 L569.7,336.9 L569.7,335.9 L577.8,334.9 L577.6,336.5 L581.7,338.4 L586.6,338.2 L586.9,335.4 L589.3,334.1 Z M616.9,352.2 L617.9,353.7 L619.0,353.9 L619.9,352.9 L621.1,353.7 L621.6,355.4 L624.7,351.6 L625.1,349.1 L634.3,345.0 L634.2,346.5 L635.1,346.9 L636.6,346.2 L637.5,345.2 L638.8,346.2 L638.9,346.7 L638.6,349.1 L635.0,349.8 L637.1,354.6 L630.4,362.8 L624.0,368.0 L619.3,367.9 L612.0,371.8 L605.5,371.8 L606.7,369.2 L606.9,368.4 L609.3,367.6 L611.0,366.8 L611.1,365.5 L609.2,365.1 L607.8,365.6 L609.5,358.2 L616.9,352.2 Z M532.5,361.6 L528.4,359.9 L527.3,360.5 L526.8,361.0 L522.8,360.0 L520.0,358.8 L518.2,355.5 L523.0,352.9 L531.5,352.2 L534.7,353.3 L537.5,351.0 L537.9,351.9 L540.6,354.8 L542.0,354.7 L543.0,355.2 L543.2,357.1 L543.6,358.1 L545.6,358.1 L547.4,357.8 L548.3,359.2 L549.3,359.4 L550.4,360.9 L551.1,362.5 L554.0,364.4 L554.6,365.4 L554.5,366.6 L547.7,370.8 L542.7,369.9 L532.5,361.6 Z M622.8,333.6 L625.8,331.4 L625.9,330.6 L623.7,331.6 L623.6,330.6 L625.1,328.8 L627.5,328.8 L627.4,330.0 L637.0,329.3 L638.0,330.7 L637.7,333.0 L636.3,333.3 L624.4,335.1 L623.0,334.9 L622.4,334.5 L622.8,333.6 Z M606.8,333.3 L611.7,329.6 L612.9,330.4 L614.1,330.5 L607.3,335.4 L607.9,336.8 L607.2,337.3 L601.2,336.2 L605.7,332.8 L605.1,331.6 L607.0,330.8 L607.4,331.2 L606.3,332.8 L606.8,333.3 Z M600.4,376.3 L601.7,374.9 L604.5,373.7 L603.9,375.6 L604.9,377.6 L600.8,380.7 L593.1,382.7 L593.8,379.6 L596.3,379.0 L597.5,379.0 L600.4,376.3 Z M614.8,334.1 L615.2,333.0 L617.1,332.0 L617.9,333.3 L622.1,329.9 L621.7,332.7 L618.6,336.7 L617.2,337.0 L617.1,336.0 L616.6,334.5 L614.8,334.1 Z M599.8,333.9 L598.8,334.1 L596.7,334.1 L597.3,332.3 L599.5,330.8 L601.4,330.7 L602.5,332.0 L602.6,333.3 L602.2,333.9 L599.8,333.9 Z M574.8,376.8 L572.6,376.7 L571.4,376.1 L575.3,373.1 L577.2,373.4 L577.2,375.0 L574.8,376.8 Z M527.9,340.8 L526.7,340.2 L527.3,338.8 L526.6,337.5 L528.5,335.0 L529.2,335.8 L530.4,335.8 L530.2,337.6 L529.0,337.6 L528.2,338.2 L527.9,340.8 Z M603.0,371.6 L602.5,370.1 L605.4,367.3 L604.8,370.7 L603.9,370.9 L603.0,371.6 Z M596.6,335.9 L595.6,337.8 L594.6,338.3 L594.2,337.5 L594.4,336.6 L595.7,335.8 L596.3,334.7 L598.9,334.7 L599.5,335.2 L596.6,335.9 Z M445.8,340.4 L445.5,340.9 L446.6,341.7 L445.3,342.7 L443.7,342.4 L443.8,342.0 L445.1,341.4 L445.2,340.2 L444.7,339.2 L440.7,335.5 L433.8,333.8 L432.8,332.8 L431.3,330.5 L431.0,329.5 L431.2,328.1 L439.2,330.1 L445.5,327.4 L452.9,330.8 L455.9,334.0 L445.8,340.4 Z M454.1,341.2 L453.4,342.1 L451.4,341.1 L450.6,340.2 L451.5,339.3 L453.0,339.3 L454.1,340.8 L454.1,341.2 Z M821.9,226.3 L817.5,229.8 L817.7,230.9 L817.5,231.8 L813.3,237.3 L840.6,246.6 L842.1,247.4 L843.9,252.6 L847.9,252.8 L850.9,252.6 L846.8,258.7 L830.4,256.9 L821.7,251.6 L821.9,248.7 L826.4,247.7 L822.2,247.4 L819.1,249.8 L816.0,246.9 L814.9,249.5 L812.1,247.0 L812.9,245.8 L812.3,244.6 L808.5,246.4 L806.1,240.5 L805.1,241.3 L805.4,243.3 L803.6,241.4 L802.0,238.9 L803.5,237.6 L803.2,236.9 L802.8,234.4 L806.7,230.2 L806.2,228.5 L802.5,232.7 L802.3,237.7 L800.4,238.0 L801.5,239.8 L801.2,240.7 L797.6,243.0 L798.8,246.3 L794.4,250.5 L789.1,251.1 L786.4,248.2 L784.7,242.9 L784.6,242.0 L787.8,242.2 L786.1,234.8 L783.6,236.0 L782.9,234.9 L782.9,233.3 L777.2,228.6 L774.5,228.2 L772.4,228.9 L771.8,227.9 L770.9,227.3 L771.5,225.3 L771.0,224.6 L772.3,224.2 L773.3,223.1 L774.2,222.9 L777.4,223.2 L781.5,223.6 L784.7,225.9 L794.2,218.3 L795.8,218.9 L797.4,220.4 L797.2,221.9 L797.8,223.7 L802.4,220.7 L804.7,223.4 L806.0,219.0 L809.2,219.0 L808.5,211.9 L802.4,212.8 L800.2,214.9 L793.6,214.1 L789.2,216.0 L786.3,215.0 L784.8,215.5 L784.3,216.1 L780.9,214.0 L777.6,215.5 L776.5,215.6 L770.0,209.6 L769.1,206.7 L770.5,205.3 L771.1,204.5 L768.9,204.9 L768.4,203.6 L768.7,202.5 L765.3,202.3 L762.4,200.1 L760.0,200.7 L757.7,197.7 L756.4,198.4 L757.7,199.4 L756.8,200.6 L755.2,201.0 L749.9,199.1 L755.9,192.6 L755.7,187.4 L767.3,185.4 L772.3,181.0 L778.6,178.3 L788.8,180.4 L797.5,186.0 L808.2,185.4 L809.8,187.0 L810.8,187.4 L809.4,190.1 L814.5,197.4 L812.8,201.8 L811.5,203.3 L810.6,203.6 L812.6,217.2 L818.2,227.2 L819.1,226.5 L818.1,221.0 L821.3,219.9 L821.9,226.3 Z M736.1,175.8 L737.6,175.9 L737.7,175.0 L737.3,173.8 L751.8,172.1 L756.2,174.3 L757.7,177.4 L755.9,178.7 L752.7,177.8 L750.9,178.6 L744.1,173.6 L746.6,177.3 L749.9,178.5 L745.9,180.3 L744.9,178.3 L744.9,177.4 L743.7,177.9 L742.4,178.1 L741.8,177.1 L741.7,176.1 L740.5,177.1 L736.1,175.8 Z M739.3,209.9 L734.3,211.5 L726.6,208.2 L729.9,206.0 L738.3,204.1 L740.4,207.1 L738.7,208.7 L739.3,209.9 Z M744.2,190.3 L747.2,189.7 L748.0,189.0 L752.2,189.6 L752.0,195.7 L750.5,197.9 L746.5,196.0 L744.2,190.3 Z M741.6,187.2 L749.1,187.0 L748.1,188.4 L742.2,189.5 L741.9,189.0 L740.6,189.1 L740.6,187.7 L741.6,187.2 Z M740.4,181.6 L741.1,180.2 L745.3,180.3 L744.7,181.5 L743.5,181.9 L740.4,181.6 Z" />
+                  </g>
+                </g>
+
+                <!-- Curved Network Arcs + Live Animated Streaming Data Comets -->
+                <g class="map-arcs" fill="none" stroke-linecap="round">
+                  <path id="arc-sumatera" class="network-arc" d="M289.3,298.3 Q218,215 180.2,162.0" />
+                  <path id="arc-jatim" class="network-arc" d="M289.3,298.3 Q336,274 380.2,315.7" />
+                  <path id="arc-kalimantan" class="network-arc" d="M289.3,298.3 Q368,210 453.6,183.3" />
+                  <path id="arc-sulawesi" class="network-arc" d="M289.3,298.3 Q420,235 534.8,221.9" />
+                  <path id="arc-timur" class="network-arc" d="M289.3,298.3 Q560,185 824.7,239.3" />
+                  <path id="arc-intl" class="network-arc network-arc--intl" d="M289.3,298.3 Q275,148 332,48" />
+
+                  <circle class="arc-packet" r="3.6" fill="#1e82e6" filter="url(#packetGlow)">
+                    <animateMotion dur="3.4s" repeatCount="indefinite"><mpath href="#arc-sumatera" /></animateMotion>
+                  </circle>
+                  <circle class="arc-packet" r="3.2" fill="#1e82e6" filter="url(#packetGlow)">
+                    <animateMotion dur="2.6s" begin="0.4s" repeatCount="indefinite"><mpath href="#arc-jatim" /></animateMotion>
+                  </circle>
+                  <circle class="arc-packet" r="3.6" fill="#0ea5e9" filter="url(#packetGlow)">
+                    <animateMotion dur="3.2s" begin="1.0s" repeatCount="indefinite"><mpath href="#arc-kalimantan" /></animateMotion>
+                  </circle>
+                  <circle class="arc-packet" r="3.6" fill="#1e82e6" filter="url(#packetGlow)">
+                    <animateMotion dur="3.8s" begin="0.7s" repeatCount="indefinite"><mpath href="#arc-sulawesi" /></animateMotion>
+                  </circle>
+                  <circle class="arc-packet" r="3.8" fill="#0ea5e9" filter="url(#packetGlow)">
+                    <animateMotion dur="4.6s" begin="1.5s" repeatCount="indefinite"><mpath href="#arc-timur" /></animateMotion>
+                  </circle>
+                  <circle class="arc-packet" r="3.4" fill="#f59e0b" filter="url(#packetGlow)">
+                    <animateMotion dur="3.6s" begin="0.2s" repeatCount="indefinite"><mpath href="#arc-intl" /></animateMotion>
+                  </circle>
+                </g>
+
+                <!-- International Collaboration Pill -->
+                <g transform="translate(260, 18)">
+                  <rect width="238" height="34" rx="17" fill="#ffffff" stroke="#c3e0fc" stroke-width="1.2" filter="url(#nodeShadow)" />
+                  <circle cx="18" cy="17" r="4.5" fill="#f59e0b" />
+                  <text x="31" y="21" fill="#052859" font-size="11" font-weight="700">Jaringan Global · 14 Negara Mitra</text>
+                </g>
+
+                <!-- Clickable Regional Hub Nodes (Exact Real Projected Coordinates!) -->
+                <g class="map-nodes">
+                  <g class="map-node" tabindex="0" role="button" data-region-node="sumatera" aria-label="Wilayah Sumatera: 31 Kampus Mitra">
+                    <circle class="node-pulse" cx="180.2" cy="162.0" r="18" />
+                    <circle class="node-core" cx="180.2" cy="162.0" r="7" filter="url(#nodeShadow)" />
+                    <text class="node-label" x="180.2" y="144.0" text-anchor="middle">Sumatera</text>
+                    <text class="node-count" x="180.2" y="185.0" text-anchor="middle" data-node-metric="sumatera">31 Kampus</text>
+                  </g>
+
+                  <g class="map-node is-active" tabindex="0" role="button" data-region-node="jabar" aria-label="DKI Jakarta &amp; Jawa Barat: 58 Kampus Mitra">
+                    <circle class="node-pulse node-pulse--hub" cx="289.3" cy="298.3" r="22" />
+                    <circle class="node-core node-core--hub" cx="289.3" cy="298.3" r="9" filter="url(#nodeShadow)" />
+                    <text class="node-label node-label--hub" x="275.3" y="276.3" text-anchor="middle">Jakarta &amp; Jabar</text>
+                    <text class="node-count" x="279.3" y="332.3" text-anchor="middle" data-node-metric="jabar">58 Kampus</text>
+                  </g>
+
+                  <g class="map-node" tabindex="0" role="button" data-region-node="jatim" aria-label="Jawa Tengah, DIY &amp; Jawa Timur: 49 Kampus Mitra">
+                    <circle class="node-pulse" cx="380.2" cy="315.7" r="18" />
+                    <circle class="node-core" cx="380.2" cy="315.7" r="7.5" filter="url(#nodeShadow)" />
+                    <text class="node-label" x="392.2" y="295.7" text-anchor="middle">Jateng, DIY &amp; Jatim</text>
+                    <text class="node-count" x="388.2" y="347.7" text-anchor="middle" data-node-metric="jatim">49 Kampus</text>
+                  </g>
+
+                  <g class="map-node" tabindex="0" role="button" data-region-node="kalimantan" aria-label="Wilayah Kalimantan: 18 Kampus Mitra">
+                    <circle class="node-pulse" cx="453.6" cy="183.3" r="17" />
+                    <circle class="node-core" cx="453.6" cy="183.3" r="7" filter="url(#nodeShadow)" />
+                    <text class="node-label" x="453.6" y="165.3" text-anchor="middle">Kalimantan</text>
+                    <text class="node-count" x="453.6" y="206.3" text-anchor="middle" data-node-metric="kalimantan">18 Kampus</text>
+                  </g>
+
+                  <g class="map-node" tabindex="0" role="button" data-region-node="sulawesi" aria-label="Wilayah Sulawesi: 16 Kampus Mitra">
+                    <circle class="node-pulse" cx="534.8" cy="221.9" r="17" />
+                    <circle class="node-core" cx="534.8" cy="221.9" r="7" filter="url(#nodeShadow)" />
+                    <text class="node-label" x="570.8" y="213.9" text-anchor="start">Sulawesi</text>
+                    <text class="node-count" x="570.8" y="229.9" text-anchor="start" data-node-metric="sulawesi">16 Kampus</text>
+                  </g>
+
+                  <g class="map-node" tabindex="0" role="button" data-region-node="timur" aria-label="Bali, Nusa Tenggara, Maluku &amp; Papua: 13 Kampus Mitra">
+                    <circle class="node-pulse" cx="824.7" cy="239.3" r="18" />
+                    <circle class="node-core" cx="824.7" cy="239.3" r="7" filter="url(#nodeShadow)" />
+                    <text class="node-label" x="824.7" y="219.3" text-anchor="middle">Bali, Nusra &amp; Papua</text>
+                    <text class="node-count" x="824.7" y="263.3" text-anchor="middle" data-node-metric="timur">13 Kampus</text>
+                  </g>
+                </g>
+              </svg>
+            </div>
+
+            <!-- Region Selector Pills -->
+            <div class="region-selector-bar" role="tablist" aria-label="Pilih koridor wilayah">
+              <button type="button" class="region-tab is-active" role="tab" aria-selected="true" data-region-select="jabar">Jakarta &amp; Jabar</button>
+              <button type="button" class="region-tab" role="tab" aria-selected="false" data-region-select="jatim">Jateng, DIY &amp; Jatim</button>
+              <button type="button" class="region-tab" role="tab" aria-selected="false" data-region-select="sumatera">Sumatera</button>
+              <button type="button" class="region-tab" role="tab" aria-selected="false" data-region-select="kalimantan">Kalimantan</button>
+              <button type="button" class="region-tab" role="tab" aria-selected="false" data-region-select="sulawesi">Sulawesi</button>
+              <button type="button" class="region-tab" role="tab" aria-selected="false" data-region-select="timur">Bali, Nusra &amp; Papua</button>
+            </div>
+          </div>
+
+          <!-- Clean Pure-White Regional Inspector Card -->
+          <aside class="region-detail-card" aria-live="polite" data-reveal-item>
+            <div class="region-detail-header">
+              <span class="region-badge" id="region-badge">HUB NASIONAL · ERLANGGA CENTER</span>
+              <h3 class="region-title" id="region-title">DKI Jakarta &amp; Jawa Barat</h3>
+              <p class="region-cities" id="region-cities">Jakarta · Depok · Bandung · Bogor · Bekasi · Cirebon</p>
+            </div>
+
+            <div class="region-metrics-grid">
+              <div class="rm-item">
+                <span class="rm-val" id="rm-kampus">58</span>
+                <span class="rm-label">Kampus Mitra</span>
+              </div>
+              <div class="rm-item">
+                <span class="rm-val" id="rm-profesor">182</span>
+                <span class="rm-label">Profesor / Guru Besar</span>
+              </div>
+              <div class="rm-item">
+                <span class="rm-val" id="rm-penulis">890</span>
+                <span class="rm-label">Penulis Kontributor</span>
+              </div>
+              <div class="rm-item">
+                <span class="rm-val" id="rm-jurnal">640</span>
+                <span class="rm-label">Jurnal &amp; E-Modul</span>
+              </div>
+            </div>
+
+            <div class="region-license-bar">
+              <div class="rlb-row">
+                <span>Lisensi Aktif Wilayah</span>
+                <strong id="rm-lisensi">52.400 Lisensi</strong>
+              </div>
+              <div class="rlb-track" aria-hidden="true">
+                <div class="rlb-fill" id="rm-share-bar" style="width: 36%"></div>
+              </div>
+              <span class="rlb-note" id="rm-share-note">36% dari total 145.800+ lisensi nasional NEMO</span>
+            </div>
+
+            <div class="region-clusters">
+              <span class="rc-heading">Rumpun Kontribusi Utama:</span>
+              <div class="rc-chip-list" id="rm-disciplines">
+                <span>Teknik &amp; Informatika</span>
+                <span>Ekonomi &amp; Bisnis</span>
+                <span>Kedokteran</span>
+                <span>Hukum &amp; Sosial</span>
+              </div>
+            </div>
+
+            <button type="button" class="btn-sky-full btn-shine" data-open-modal="contributor">
+              Ajukan Kemitraan / Jadi Kontributor →
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         PRIORITY 3: KOTAK IKLAN & RUANG PROMO SPOTLIGHT
+         ================================================================ -->
+    <section class="section section--promo" id="promo">
+      <div class="container">
+        <div class="section-head-split section-head-split--compact" data-reveal>
+          <div>
+            <span class="ice-pill">Kotak Iklan &amp; Sorotan Kampanye</span>
+            <h2 class="section-title">Ruang Promo, Rilis &amp; Kemitraan Ekosistem</h2>
+          </div>
+          <button type="button" class="btn-outline-pill" data-open-modal="ad">
+            <span>Pasang Iklan / Sponsor</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </button>
+        </div>
+
+        <div class="ad-showcase-grid" data-reveal-group>
+          <!-- Main Interactive 3-Slide Campaign Box -->
+          <div class="ad-spotlight-box" id="ad-carousel" role="region" aria-roledescription="carousel" aria-label="Kotak iklan dan promo utama" data-reveal-item>
+            <div class="ad-progress-bar" aria-hidden="true"><span class="ad-progress-fill" id="ad-progress-fill"></span></div>
+            <div class="ad-slides">
+              <!-- Slide 1 -->
+              <article class="ad-slide is-active" data-ad-slide="0">
+                <img src="./assets/ad-spotlight.jpg" alt="Visual promosi lisensi kampus NEMO dan Pustaka Digital Erlangga" class="ad-slide-bg" data-parallax-img="0.14" loading="lazy" />
+                <div class="ad-slide-scrim" aria-hidden="true"></div>
+                <div class="ad-slide-content">
+                  <div class="ad-meta-row">
+                    <span class="ad-tag ad-tag--gold">IKLAN UNGGULAN · PROMO INSTITUSI</span>
+                    <span class="ad-period">Berlaku s.d. 30 Juni 2026</span>
+                  </div>
+                  <h3 class="ad-title">Bundling Lisensi Kampus NEMO + 3.240 Pustaka Erlangga Hemat 35%</h3>
+                  <p class="ad-desc">
+                    Dapatkan migrasi data akademik, pelatihan dosen, integrasi SSO/PDDIKTI, serta <strong>500 kursi uji coba gratis</strong> selama 1 semester penuh.
+                  </p>
+                  <div class="ad-perks">
+                    <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Gratis Onboarding 14 Hari</span>
+                    <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Akses 1.850+ Jurnal</span>
+                    <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Support Khusus Kampus</span>
+                  </div>
+                  <div class="ad-actions">
+                    <button type="button" class="btn-white-pill btn-white-pill--lg" data-open-modal="demo">
+                      Klaim Kuota Promo →
+                    </button>
+                    <span class="ad-quota">Tersisa <strong>14 dari 50</strong> kuota kampus</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Slide 2 -->
+              <article class="ad-slide" data-ad-slide="1" hidden>
+                <img src="./assets/academic-collab.jpg" alt="Program Call for Authors dan Kontributor Materi Penerbit Erlangga" class="ad-slide-bg" data-parallax-img="0.14" loading="lazy" />
+                <div class="ad-slide-scrim ad-slide-scrim--deep" aria-hidden="true"></div>
+                <div class="ad-slide-content">
+                  <div class="ad-meta-row">
+                    <span class="ad-tag ad-tag--sky">CALL FOR CONTRIBUTORS · ERLANGGA</span>
+                    <span class="ad-period">Gelombang II · 2026</span>
+                  </div>
+                  <h3 class="ad-title">Bergabung dengan 2.450+ Penulis &amp; 480+ Guru Besar Kontributor NEMO</h3>
+                  <p class="ad-desc">
+                    Terbitkan buku ajar digital ber-ISBN, paket RPS interaktif, dan bank soal tervalidasi dengan skema royalti transparan ke <strong>185+ perguruan tinggi</strong>.
+                  </p>
+                  <div class="ad-perks">
+                    <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> ISBN &amp; Kurasi Editorial</span>
+                    <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Royalti Berbasis Lisensi</span>
+                    <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Sertifikat Kontributor</span>
+                  </div>
+                  <div class="ad-actions">
+                    <button type="button" class="btn-white-pill btn-white-pill--lg" data-open-modal="contributor">
+                      Daftar Kontributor Materi →
+                    </button>
+                    <span class="ad-quota">Terbuka untuk <strong>14 rumpun keilmuan</strong></span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Slide 3 -->
+              <article class="ad-slide" data-ad-slide="2" hidden>
+                <img src="./assets/campus-modern.jpg" alt="Simposium Nasional Transformasi Digital Perguruan Tinggi" class="ad-slide-bg" data-parallax-img="0.14" loading="lazy" />
+                <div class="ad-slide-scrim ad-slide-scrim--deep" aria-hidden="true"></div>
+                <div class="ad-slide-content">
+                  <div class="ad-meta-row">
+                    <span class="ad-tag ad-tag--white">SPONSORED EVENT · SIMPOSIUM NASIONAL</span>
+                    <span class="ad-period">18 Desember 2026 · Hybrid</span>
+                  </div>
+                  <h3 class="ad-title">Forum Rektor &amp; Dekan: Akselerasi Akreditasi Unggul via LMS Terpadu</h3>
+                  <p class="ad-desc">
+                    Hadirkan 12 pimpinan perguruan tinggi &amp; pakar teknologi pembelajaran. Live dari Jakarta Convention Hall dan disiarkan interaktif melalui platform NEMO.
+                  </p>
+                  <div class="ad-perks">
+                    <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> E-Sertifikat 8 JP</span>
+                    <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Studi Kasus 6 Kampus Mitra</span>
+                    <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Gratis Civitas Akademika</span>
+                  </div>
+                  <div class="ad-actions">
+                    <button type="button" class="btn-white-pill btn-white-pill--lg" data-open-modal="demo">
+                      Amankan Kursi Webinar →
+                    </button>
+                    <span class="ad-quota"><strong>1.420 / 2.000</strong> peserta terdaftar</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="ad-controls">
+              <div class="ad-dots" role="tablist" aria-label="Pilih slide promo">
+                <button type="button" class="ad-dot is-active" data-ad-goto="0" aria-label="Slide 1: Promo Lisensi Kampus" aria-selected="true"></button>
+                <button type="button" class="ad-dot" data-ad-goto="1" aria-label="Slide 2: Call for Contributors" aria-selected="false"></button>
+                <button type="button" class="ad-dot" data-ad-goto="2" aria-label="Slide 3: Simposium Nasional" aria-selected="false"></button>
+              </div>
+              <div class="ad-nav-arrows">
+                <button type="button" class="ad-arrow" id="ad-prev" aria-label="Promo sebelumnya">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <button type="button" class="ad-arrow" id="ad-next" aria-label="Promo berikutnya">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Companion Commercial Ad Slot -->
+          <aside class="ad-companion-box" aria-label="Kotak iklan mitra dan rilis buku" data-reveal-item>
+            <div class="ad-companion-head">
+              <span class="ice-pill ice-pill--sm">SPONSORED · KOTAK IKLAN</span>
+              <span class="ad-slot-size">Slot Mitra 1:1</span>
+            </div>
+
+            <div class="ad-companion-body">
+              <div class="ad-book-visual" aria-hidden="true">
+                <div class="book-spine-card">
+                  <span class="book-edition">EDISI 2026 · ERLANGGA</span>
+                  <strong>Katalog Buku Ajar Perguruan Tinggi</strong>
+                  <small>3.240+ Judul Digital &amp; Cetak</small>
+                </div>
+              </div>
+              <h3 class="ad-companion-title">Katalog Resmi Buku Teks &amp; Modul Digital 2026/2027</h3>
+              <p class="ad-companion-desc">
+                Diskon khusus perpustakaan &amp; pengadaan prodi hingga <strong>25%</strong> untuk paket literatur digital + cetak.
+              </p>
+              <button type="button" class="btn-navy-full" data-open-modal="demo">Unduh Katalog &amp; Harga</button>
+            </div>
+
+            <div class="ad-companion-footer">
+              <span>Ruang promosi tersedia untuk mitra pendidikan &amp; sponsor.</span>
+              <button type="button" class="link-inline" data-open-modal="ad">Media Kit →</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         5 PERAN EKOSISTEM
+         ================================================================ -->
+    <section class="section section--roles" id="peran">
+      <div class="container">
+        <div class="section-head-center" data-reveal>
+          <span class="ice-pill">Ekosistem Kampus Terintegrasi</span>
+          <h2 class="section-title">Satu Platform untuk 5 Peran Strategis</h2>
+          <p class="section-lead">
+            Setiap pemangku kepentingan kampus memperoleh ruang kerja yang presisi—dari pengalaman belajar mahasiswa hingga kendali multi-tenant pusat.
+          </p>
+        </div>
+
+        <div class="role-tabs" role="tablist" aria-label="Pilih peran pengguna NEMO" data-reveal data-sliding-tabs>
+          <span class="tab-slider" aria-hidden="true"></span>
+          <button type="button" class="role-tab is-active" role="tab" aria-selected="true" data-role-tab="mahasiswa">
+            <span class="role-tab-num">01</span> Mahasiswa
+          </button>
+          <button type="button" class="role-tab" role="tab" aria-selected="false" data-role-tab="dosen">
+            <span class="role-tab-num">02</span> Dosen
+          </button>
+          <button type="button" class="role-tab" role="tab" aria-selected="false" data-role-tab="operator">
+            <span class="role-tab-num">03</span> Operator Kampus
+          </button>
+          <button type="button" class="role-tab" role="tab" aria-selected="false" data-role-tab="penerbit">
+            <span class="role-tab-num">04</span> Penerbit Erlangga
+          </button>
+          <button type="button" class="role-tab" role="tab" aria-selected="false" data-role-tab="superadmin">
+            <span class="role-tab-num">05</span> Superadmin
+          </button>
+        </div>
+
+        <div class="role-stage" id="role-stage" aria-live="polite" data-reveal>
+          <div class="role-info-col">
+            <span class="ice-pill ice-pill--sm" id="role-badge">PESERTA DIDIK · FOKUS BELAJAR &amp; CAPAIAN</span>
+            <h3 class="role-title" id="role-title">Pengalaman Belajar Terarah, Interaktif &amp; Terukur</h3>
+            <p class="role-desc" id="role-desc">
+              Mahasiswa bergabung ke mata kuliah dengan kunci enrollment instan, menyelesaikan pretest penempatan, membaca pustaka resmi Erlangga, hingga melacak capaian XP dan peringkat kelas.
+            </p>
+            <ul class="role-checklist" id="role-checklist">
+              <li>Akses materi, slide, video &amp; modul tersusun rapi per pekan pertemuan</li>
+              <li>Kumpulkan tugas berkas/teks dan kerjakan kuis dengan timer otomatis</li>
+              <li>Pantau perolehan XP, kenaikan level &amp; lencana prestasi kelas</li>
+              <li>Baca 3.240+ koleksi Pustaka Digital Erlangga tanpa berpindah aplikasi</li>
+            </ul>
+            <button type="button" class="btn-sky-lg btn-shine" data-open-modal="login">Coba Portal Peran Ini →</button>
+          </div>
+
+          <div class="role-preview-col" data-parallax="0.04">
+            <div class="ui-mockup-card" id="role-mockup">
+              <div class="ui-mockup-bar">
+                <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="mockup-url" id="mockup-url">nemo.erlanggainstitute.id/mahasiswa</span>
+                <span class="mockup-pill">LIVE PREVIEW</span>
+              </div>
+              <div class="ui-mockup-body" id="mockup-body">
+                <div class="mock-header-row">
+                  <div>
+                    <small class="mock-eyebrow">Semester Genap 2025/2026</small>
+                    <h4 class="mock-h4">Dashboard Capaian Mahasiswa</h4>
+                  </div>
+                  <span class="mock-xp-badge">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                    <span>2.840 XP · Level 5</span>
+                  </span>
+                </div>
+                <div class="mock-kpi-row">
+                  <div class="mock-stat"><span>Mata Kuliah Aktif</span><strong>6 Kelas</strong></div>
+                  <div class="mock-stat"><span>Progres Modul</span><strong>88%</strong></div>
+                  <div class="mock-stat"><span>Peringkat Kelas</span><strong>#3</strong></div>
+                </div>
+                <div class="mock-list">
+                  <div class="mock-list-item">
+                    <div>
+                      <strong>Jaringan Komputer — Praktikum VLSM</strong>
+                      <small>Lab Subnetting Interaktif · Nilai 92/100</small>
+                    </div>
+                    <span class="mock-status mock-status--done">Lulus</span>
+                  </div>
+                  <div class="mock-list-item">
+                    <div>
+                      <strong>Pustaka Erlangga: Arsitektur Sistem Digital</strong>
+                      <small>Bab 6 dibaca · 14 catatan tersimpan</small>
+                    </div>
+                    <span class="mock-status mock-status--active">Lanjut Baca</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         KAPABILITAS INTI
+         ================================================================ -->
+    <section class="section section--features" id="fitur">
+      <div class="container">
+        <div class="section-head-split" data-reveal>
+          <div>
+            <span class="ice-pill">Fitur Unggulan NEMO</span>
+            <h2 class="section-title">Kapabilitas Inti Infrastruktur Kampus</h2>
+          </div>
+          <p class="section-lead section-lead--right">
+            Dirancang dari kebutuhan nyata perkuliahan perguruan tinggi — terstruktur, terukur, dan siap diadopsi lintas fakultas.
+          </p>
+        </div>
+
+        <div class="features-bento" data-reveal-group>
+          <article class="feat-card feat-card--wide" data-reveal-item data-tilt data-spotlight>
+            <div class="feat-top">
+              <span class="feat-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><line x1="21" y1="4" x2="14" y2="4"/><line x1="10" y1="4" x2="3" y2="4"/><line x1="21" y1="12" x2="12" y2="12"/><line x1="8" y1="12" x2="3" y2="12"/><line x1="21" y1="20" x2="16" y2="20"/><line x1="12" y1="20" x2="3" y2="20"/><line x1="14" y1="2" x2="14" y2="6"/><line x1="8" y1="10" x2="8" y2="14"/><line x1="16" y1="18" x2="16" y2="22"/></svg>
+              </span>
+              <span class="feat-pill">Evaluasi Adaptif</span>
+            </div>
+            <h3>Pretest Penempatan Level</h3>
+            <p>Evaluasi diagnostik di awal mata kuliah memetakan titik mulai belajar mahasiswa secara otomatis pada tiga jalur kompetensi.</p>
+            <div class="tier-preview">
+              <div class="tier-box"><span class="tier-num">1</span><div><strong>Dasar</strong><small>Penguatan fondasi konsep</small></div></div>
+              <div class="tier-box"><span class="tier-num">2</span><div><strong>Menengah</strong><small>Studi kasus terapan</small></div></div>
+              <div class="tier-box"><span class="tier-num">3</span><div><strong>Lanjut</strong><small>Proyek &amp; riset mandiri</small></div></div>
+            </div>
+          </article>
+
+          <article class="feat-card feat-card--wide" data-reveal-item data-tilt data-spotlight>
+            <div class="feat-top">
+              <span class="feat-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><line x1="8" y1="9" x2="16" y2="9"/><line x1="8" y1="13" x2="13" y2="13"/></svg>
+              </span>
+              <span class="feat-pill">Rubrik Terstruktur</span>
+            </div>
+            <h3>Penilaian Otomatis &amp; Feedback Dosen</h3>
+            <p>Soal objektif dikoreksi seketika oleh sistem, sementara esai dan proyek memperoleh catatan umpan balik langsung dari dosen pengampu.</p>
+            <div class="feedback-callout">
+              <span class="fc-label">Catatan Dosen · Dr. Rina Kusuma, M.Kom</span>
+              <p>“Analisis studi kasus sudah runtut dan berbasis data; pertajam penulisan sitasi referensi pada bab tinjauan pustaka.”</p>
+            </div>
+          </article>
+
+          <article class="feat-card" data-reveal-item data-tilt data-spotlight>
+            <div class="feat-top">
+              <span class="feat-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+              </span>
+              <span class="feat-pill">3.240+ Judul</span>
+            </div>
+            <h3>Pustaka Digital Erlangga</h3>
+            <p>Pembaca buku teks, jurnal, dan modul perkuliahan resmi yang terhubung langsung ke silabus mata kuliah.</p>
+            <div class="feat-mini-metric">
+              <span>Koleksi Terintegrasi</span>
+              <strong>3.240+ Buku &amp; 1.850+ Jurnal</strong>
+            </div>
+          </article>
+
+          <article class="feat-card" data-reveal-item data-tilt data-spotlight>
+            <div class="feat-top">
+              <span class="feat-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+              </span>
+              <span class="feat-pill">Engagement +42%</span>
+            </div>
+            <h3>Gamifikasi &amp; Papan Peringkat</h3>
+            <p>Perolehan XP, jenjang level, dan lencana capaian menjaga konsistensi belajar mahasiswa sepanjang semester.</p>
+            <div class="badge-pills-row">
+              <span>Pemula</span><span>Aktif</span><span>Berprestasi</span><span class="is-gold">Bintang Kelas</span>
+            </div>
+          </article>
+
+          <article class="feat-card" data-reveal-item data-tilt data-spotlight>
+            <div class="feat-top">
+              <span class="feat-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+              </span>
+              <span class="feat-pill">28 Modul Lab</span>
+            </div>
+            <h3>VLSM &amp; Virtual Lab Interaktif</h3>
+            <p>Simulasi praktikum pembagian subnet jaringan dan latihan teknis dengan validasi hasil otomatis secara real-time.</p>
+            <div class="terminal-preview">
+              <code>&gt; subnet 192.168.10.0/24 --verify</code>
+              <span>Status: VALID · Ambang lulus ≥75</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         BERITA, RISET & AGENDA
+         ================================================================ -->
+    <section class="section section--news" id="berita">
+      <div class="container">
+        <div class="section-head-split" data-reveal>
+          <div>
+            <span class="ice-pill">Kabar Ekosistem &amp; Publikasi</span>
+            <h2 class="section-title">Berita, Agenda &amp; Laporan Akademik</h2>
+          </div>
+          <div class="news-tabs" role="tablist" aria-label="Kategori informasi" data-sliding-tabs>
+            <span class="tab-slider" aria-hidden="true"></span>
+            <button type="button" class="news-tab is-active" role="tab" aria-selected="true" data-news-tab="berita">Berita &amp; Rilis</button>
+            <button type="button" class="news-tab" role="tab" aria-selected="false" data-news-tab="agenda">Agenda Kampus</button>
+            <button type="button" class="news-tab" role="tab" aria-selected="false" data-news-tab="laporan">Laporan &amp; Brosur</button>
+          </div>
+        </div>
+
+        <div class="news-grid" id="news-grid" aria-live="polite" data-reveal>
+          <article class="news-featured">
+            <img src="./assets/campus-modern.jpg" alt="Kolaborasi transformasi digital perguruan tinggi" data-parallax-img="0.14" loading="lazy" />
+            <div class="news-featured-overlay" aria-hidden="true"></div>
+            <div class="news-featured-body">
+              <span class="news-pill" id="nf-tag">KOLABORASI NASIONAL</span>
+              <h3 id="nf-title">Erlangga Institute Perluas Jaringan NEMO ke 185+ Perguruan Tinggi di 34 Provinsi</h3>
+              <p id="nf-excerpt">Inisiatif akselerasi pustaka digital dan bank soal tervalidasi guru besar kini melayani lebih dari 145.800 lisensi aktif mahasiswa dan dosen.</p>
+              <div class="news-meta-foot">
+                <span id="nf-date">28 November 2026</span>
+                <button type="button" class="link-white" data-open-modal="demo">Baca Ringkasan →</button>
+              </div>
+            </div>
+          </article>
+
+          <div class="news-stack" id="news-stack">
+            <article class="news-row">
+              <span class="news-row-tag">INOVASI PRODUK</span>
+              <h4>Integrasi Pembaca Jurnal &amp; 28 Modul Virtual Lab Terbaru di NEMO v4.2</h4>
+              <span class="news-row-date">21 November 2026 · 4 menit baca</span>
+            </article>
+            <article class="news-row">
+              <span class="news-row-tag">GURU BESAR</span>
+              <h4>480+ Profesor Bergabung dalam Dewan Kurasi Kurikulum Berbasis OBE</h4>
+              <span class="news-row-date">14 November 2026 · 5 menit baca</span>
+            </article>
+            <article class="news-row">
+              <span class="news-row-tag">KEPATUHAN DATA</span>
+              <h4>Panduan Sinkronisasi Kelas &amp; Pelaporan Akademik Kampus untuk Tahun Ajaran 2026/2027</h4>
+              <span class="news-row-date">05 November 2026 · Dokumen PDF</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         FAQ INSTITUSI
+         ================================================================ -->
+    <section class="section section--faq" id="faq">
+      <div class="section-orb section-orb--faq" data-parallax="0.15" aria-hidden="true"></div>
+      <div class="container container--narrow">
+        <div class="section-head-center" data-reveal>
+          <span class="ice-pill">FAQ</span>
+          <h2 class="section-title">Pertanyaan Umum Kemitraan Kampus</h2>
+          <p class="section-lead">Informasi cepat mengenai lisensi, integrasi sistem kampus, kontribusi materi, hingga pemasangan iklan.</p>
+        </div>
+
+        <div class="faq-list" id="faq-accordion" data-reveal-group>
+          <details class="faq-item is-open" open data-reveal-item>
+            <summary>
+              <span>Bagaimana skema lisensi (license) NEMO untuk perguruan tinggi?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+            </summary>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>NEMO menyediakan skema lisensi fleksibel berbasis jumlah kursi aktif (per semester atau tahunan) dengan paket bundling akses penuh ke Pustaka Digital Erlangga. Setiap kampus mitra juga berhak atas kuota uji coba hingga 500 kursi selama masa onboarding.</p>
+              </div>
+            </div>
+          </details>
+          <details class="faq-item" data-reveal-item>
+            <summary>
+              <span>Apakah NEMO dapat terhubung dengan sistem SIAKAD dan pelaporan PDDIKTI kampus?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+            </summary>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Ya. Panel Operator Kampus dan Superadmin mendukung pemetaan master data fakultas, program studi, tahun ajaran aktif, impor massal peserta, serta integrasi API/SSO institusi agar data perkuliahan tetap tersentralisasi milik kampus.</p>
+              </div>
+            </div>
+          </details>
+          <details class="faq-item" data-reveal-item>
+            <summary>
+              <span>Bagaimana cara dosen atau guru besar mendaftar sebagai kontributor materi Erlangga?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+            </summary>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Dosen dan guru besar dapat mengajukan proposal buku ajar, e-modul, maupun paket bank soal melalui program Call for Contributors Erlangga Institute. Naskah yang lolos kurasi editorial akan didistribusikan ke 185+ kampus mitra dengan skema royalti transparan.</p>
+              </div>
+            </div>
+          </details>
+          <details class="faq-item" data-reveal-item>
+            <summary>
+              <span>Bagaimana mekanisme pemasangan iklan atau kerja sama promo di halaman NEMO?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+            </summary>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Ruang Iklan &amp; Sorotan Kampanye terbuka bagi penerbitan buku ajar, seminar/simposium nasional, penyelenggara sertifikasi profesi, serta mitra teknologi pendidikan yang relevan dengan ekosistem kampus. Hubungi tim Media &amp; Kemitraan melalui tombol Pasang Iklan.</p>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         BOTTOM SKY-BLUE CLOUD CTA BANNER
+         ================================================================ -->
+    <section class="section section--final-cta">
+      <div class="container">
+        <div class="final-cta-card" data-reveal>
+          <img src="./assets/hero-sky.jpg" alt="" class="final-cta-bg" data-parallax-img="0.18" loading="lazy" />
+          <div class="final-cta-scrim" aria-hidden="true"></div>
+          <div class="final-cta-inner">
+            <span class="cta-eyebrow-pill">Erlangga Institute · Penerbit Erlangga Group</span>
+            <h2>Siap Memulai Transformasi Digital Kampus Anda?</h2>
+            <p>
+              Bergabung bersama 185+ perguruan tinggi mitra dan hadirkan LMS terstruktur, pustaka resmi Erlangga, serta analitik pembelajaran terukur dalam satu ekosistem.
+            </p>
+            <div class="final-cta-actions">
+              <button type="button" class="btn-white-pill btn-white-pill--lg" data-open-modal="login">Masuk ke Platform NEMO →</button>
+              <button type="button" class="btn-glass-white" data-open-modal="demo">Jadwalkan Demo Kampus</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================================================
+       CLEAN LIGHT FOOTER WITH OFFICIAL TRANSPARENT NEMO LOGO
+       ================================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#beranda" class="footer-logo-wrap" aria-label="NEMO — Erlangga Institute">
+            <img src="./assets/logo-nemo.png" alt="NEMO — Navigation for E-learning and Mastery Online" class="footer-logo-img" />
+          </a>
+          <p class="footer-desc">
+            Erlangga Institute — Learning Management System oleh <strong>Penerbit Erlangga Group</strong>. Menghadirkan ekosistem pembelajaran perguruan tinggi yang terstruktur, terukur, dan terintegrasi nasional.
+          </p>
+          <div class="footer-badges">
+            <span>185+ Kampus Mitra</span>
+            <span>34 Provinsi</span>
+            <span>145.800+ Lisensi</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigasi Utama</h4>
+          <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#infografis">Infografis Ekosistem</a></li>
+            <li><a href="#peta-mitra">Peta Jaringan Mitra</a></li>
+            <li><a href="#promo">Kotak Iklan &amp; Promo</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platform NEMO</h4>
+          <ul>
+            <li><a href="#peran">5 Peran Terintegrasi</a></li>
+            <li><a href="#fitur">Fitur Unggulan</a></li>
+            <li><a href="#berita">Berita &amp; Agenda</a></li>
+            <li><a href="#faq">FAQ Institusi</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Akses &amp; Kemitraan</h4>
+          <ul>
+            <li><button type="button" class="footer-link-btn" data-open-modal="login">Masuk ke Platform</button></li>
+            <li><button type="button" class="footer-link-btn" data-open-modal="demo">Jadwalkan Demo Kampus</button></li>
+            <li><button type="button" class="footer-link-btn" data-open-modal="contributor">Daftar Kontributor Materi</button></li>
+            <li><button type="button" class="footer-link-btn" data-open-modal="ad">Pasang Iklan / Media Kit</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 NEMO — Erlangga Institute · Penerbit Erlangga Group. Seluruh hak cipta dilindungi.</p>
+        <div class="footer-legal">
+          <button type="button" class="footer-link-btn" data-open-modal="privacy">Kebijakan Privasi</button>
+          <button type="button" class="footer-link-btn" data-open-modal="terms">Syarat Layanan</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Campus Helpdesk Pill -->
+  <button type="button" class="floating-helpdesk" id="floating-helpdesk" data-open-modal="demo" aria-label="Bantuan dan konsultasi kemitraan kampus">
+    <span class="helpdesk-dot" aria-hidden="true"></span>
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    <span class="helpdesk-label">Konsultasi Kampus</span>
+  </button>
+
+  <!-- Native Accessible Modal Dialog -->
+  <dialog class="nemo-dialog" id="nemo-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-card">
+      <div class="dialog-head">
+        <div>
+          <span class="dialog-eyebrow" id="dialog-eyebrow">AKSES PLATFORM NEMO</span>
+          <h3 class="dialog-title" id="dialog-title">Masuk ke Erlangga Institute</h3>
+        </div>
+        <button type="button" class="dialog-close" id="dialog-close" aria-label="Tutup jendela">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="dialog-body" id="dialog-body"></div>
+    </div>
+  </dialog>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
